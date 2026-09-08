@@ -5,11 +5,13 @@ export const site = {
   description:
     "Tailor-made Northern and Southern Circuit safaris and Kilimanjaro treks across Tanzania, led by expert local guides.",
   url: "https://greenmile.net",
-  phone: "+255 765 603 466",
-  phoneHref: "tel:+255765603466",
-  whatsapp: "255765603466",
-  email: "info@greenmile.net",
+  phone: "+255 788 005 002",
+  phoneHref: "tel:+255788005002",
+  whatsapp: "255788005002",
+  email: "greenmilesafari.tz@gmail.com",
   base: "Arusha & Dar es Salaam, Tanzania",
+  instagram: "officialgreenmile",
+  instagramUrl: "https://www.instagram.com/officialgreenmile/",
 } as const;
 
 export const whatsappLink = (message?: string) =>

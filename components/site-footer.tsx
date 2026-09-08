@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Instagram, Mail, MapPin, Phone } from "lucide-react";
 import { nav, paymentMethods, site, whatsappLink } from "@/lib/site";
 import { destinations } from "@/lib/destinations";
 import { routes } from "@/lib/kilimanjaro";
@@ -48,6 +48,17 @@ export function SiteFooter() {
                   <Mail className="size-4" />
                 </span>
                 {site.email}
+              </a>
+              <a
+                href={site.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 text-sand-100/85 transition-colors hover:text-amber-brand"
+              >
+                <span className="grid size-9 shrink-0 place-items-center rounded-full border border-white/15">
+                  <Instagram className="size-4" />
+                </span>
+                @{site.instagram}
               </a>
               <p className="flex items-center gap-3 text-sand-100/85">
                 <span className="grid size-9 shrink-0 place-items-center rounded-full border border-white/15">

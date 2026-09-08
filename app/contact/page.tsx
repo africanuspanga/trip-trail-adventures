@@ -2,7 +2,14 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import {
+  Clock,
+  Instagram,
+  Mail,
+  MapPin,
+  MessageCircle,
+  Phone,
+} from "lucide-react";
 import { PageHero } from "@/components/page-hero";
 import { BookingForm } from "@/components/booking-form";
 import { Reveal } from "@/components/ui";
@@ -43,7 +50,29 @@ const CHANNELS: {
     href: `mailto:${site.email}`,
     note: "Detailed enquiries and itineraries",
   },
+  {
+    icon: Instagram,
+    label: "Instagram",
+    value: `@${site.instagram}`,
+    href: site.instagramUrl,
+    note: "Recent trips, wildlife and the crew",
+    external: true,
+  },
 ];
+
+/* An email address only gets one sensible break point. Without this the
+   browser breaks mid-domain and leaves an orphan letter on the second line. */
+function wrapAtDomain(value: string) {
+  const at = value.indexOf("@");
+  if (at <= 0) return value;
+  return (
+    <>
+      {value.slice(0, at)}
+      <wbr />
+      {value.slice(at)}
+    </>
+  );
+}
 
 export default function ContactPage() {
   return (
@@ -65,7 +94,7 @@ export default function ContactPage() {
       {/* Channels */}
       <section className="border-b border-sand-200 bg-sand-50 py-16 md:py-20">
         <div className="shell">
-          <ul className="grid gap-5 md:grid-cols-3">
+          <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {CHANNELS.map((c, i) => (
               <Reveal key={c.label} as="li" delay={i * 0.08}>
                 <a
@@ -81,8 +110,14 @@ export default function ContactPage() {
                   <p className="mt-5 text-[11px] font-bold uppercase tracking-[0.2em] text-bark-500">
                     {c.label}
                   </p>
-                  <p className="mt-2 font-display text-2xl text-forest-950">
-                    {c.value}
+                  {/* The booking address is far longer than the phone numbers,
+                      so long values step down a size and wrap at the @. */}
+                  <p
+                    className={`mt-2 break-words font-display leading-snug text-forest-950 ${
+                      c.value.length > 20 ? "text-lg" : "text-2xl"
+                    }`}
+                  >
+                    {wrapAtDomain(c.value)}
                   </p>
                   <p className="mt-2 text-[14px] leading-relaxed text-bark-600">
                     {c.note}
