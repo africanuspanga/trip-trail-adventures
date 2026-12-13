@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/kilimanjaro",
     "/contact",
     "/book",
+    "/privacy",
   ].map((path) => ({
     url: `${site.url}${path}`,
     lastModified: now,

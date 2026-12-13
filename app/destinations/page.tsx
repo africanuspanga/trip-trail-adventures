@@ -6,7 +6,8 @@ import { Reveal } from "@/components/ui";
 import { destinations, type Circuit } from "@/lib/destinations";
 
 export const metadata: Metadata = {
-  title: "Destinations",
+  alternates: { canonical: "/destinations" },
+  title: "Tanzania Safari Destinations",
   description:
     "Thirteen Tanzanian destinations: Serengeti, Ngorongoro, Tarangire, Lake Manyara, Kilimanjaro, Nyerere, Ruaha, Mikumi, Udzungwa, Saadani, Katavi, Gombe and Zanzibar.",
 };
@@ -57,7 +58,7 @@ export default function DestinationsPage() {
                 <Reveal>
                   <div className="max-w-2xl">
                     <p className="eyebrow text-bark-600">{circuit}</p>
-                    <h2 className="mt-4 text-3xl leading-tight text-forest-950 sm:text-4xl">
+                    <h2 className="mt-4 text-3xl leading-tight text-olive-950 sm:text-4xl">
                       {circuit === "Coast & Islands"
                         ? "Coast & Islands"
                         : `The ${circuit.replace(" Circuit", "")} Circuit`}
@@ -87,7 +88,7 @@ export default function DestinationsPage() {
           <>
             Tell us what you want
             <br />
-            <span className="text-amber-brand">to see. We&apos;ll do the rest.</span>
+            <span className="text-beige-brand">to see. We&apos;ll do the rest.</span>
           </>
         }
         intro="Migration crossings, chimpanzees, a summit, or simply a week of quiet under canvas. Send us the shape of it and we'll build the route."

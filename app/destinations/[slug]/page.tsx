@@ -1,3 +1,4 @@
+import { metaDescription } from "@/lib/site";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -22,10 +23,11 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   if (!d) return {};
   return {
     title: d.name,
-    description: d.summary,
+    alternates: { canonical: `/destinations/${d.slug}` },
+    description: metaDescription(d.summary),
     openGraph: {
-      title: `${d.name} · Green Mile`,
-      description: d.summary,
+      title: `${d.name} · Trip Trail Adventures`,
+      description: metaDescription(d.summary),
       images: [{ url: d.image }],
     },
   };
@@ -77,7 +79,7 @@ export default async function DestinationPage({ params }: Params) {
                 <dt className="text-[10px] font-bold uppercase tracking-[0.18em] text-bark-500">
                   {s.label}
                 </dt>
-                <dd className="mt-2 font-display text-2xl text-forest-950 md:text-3xl">
+                <dd className="mt-2 font-display text-2xl text-olive-950 md:text-3xl">
                   {s.value}
                 </dd>
               </div>
@@ -94,7 +96,7 @@ export default async function DestinationPage({ params }: Params) {
               {destination.body.map((block, i) => (
                 <Reveal key={block.heading} delay={i * 0.04}>
                   <div className="mb-11 last:mb-0">
-                    <h2 className="text-2xl leading-snug text-forest-950 md:text-[2rem]">
+                    <h2 className="text-2xl leading-snug text-olive-950 md:text-[2rem]">
                       {block.heading}
                     </h2>
                     <p className="mt-4 text-[17px] leading-[1.75] text-bark-700/90">
@@ -138,7 +140,7 @@ export default async function DestinationPage({ params }: Params) {
                     <ul className="mt-5 space-y-3.5">
                       {destination.highlights.map((h) => (
                         <li key={h} className="flex gap-3 text-[15px] leading-relaxed text-bark-700">
-                          <Check className="mt-1 size-4 shrink-0 text-amber-600" strokeWidth={3} />
+                          <Check className="mt-1 size-4 shrink-0 text-beige-600" strokeWidth={3} />
                           {h}
                         </li>
                       ))}
@@ -158,7 +160,7 @@ export default async function DestinationPage({ params }: Params) {
                 </Reveal>
 
                 <Reveal delay={0.12}>
-                  <div className="mt-5 rounded-[26px] bg-forest-950 p-7 lg:mt-0">
+                  <div className="mt-5 rounded-[26px] bg-olive-950 p-7 lg:mt-0">
                     <h3 className="text-xl text-sand-50">
                       Add {destination.name.replace(" National Park", "")} to your trip
                     </h3>
@@ -187,13 +189,13 @@ export default async function DestinationPage({ params }: Params) {
               <div className="flex flex-wrap items-end justify-between gap-4">
                 <div>
                   <p className="eyebrow text-bark-600">Itineraries</p>
-                  <h2 className="mt-4 text-3xl leading-tight text-forest-950 sm:text-4xl">
+                  <h2 className="mt-4 text-3xl leading-tight text-olive-950 sm:text-4xl">
                     Tours that visit {destination.name.replace(" National Park", "")}
                   </h2>
                 </div>
                 <Link
                   href="/packages"
-                  className="text-sm font-bold text-forest-800 underline underline-offset-4 hover:text-amber-700"
+                  className="text-sm font-bold text-olive-800 underline underline-offset-4 hover:text-beige-700"
                 >
                   All packages →
                 </Link>
@@ -222,7 +224,7 @@ export default async function DestinationPage({ params }: Params) {
         <section className="bg-sand-50 py-16 md:py-24">
           <div className="shell">
             <Reveal>
-              <h2 className="text-3xl leading-tight text-forest-950 sm:text-4xl">
+              <h2 className="text-3xl leading-tight text-olive-950 sm:text-4xl">
                 More in the {destination.circuit.replace(" Circuit", "")}
               </h2>
             </Reveal>
@@ -254,7 +256,7 @@ function InfoCard({
   return (
     <div className="rounded-[26px] border border-sand-300/70 bg-white p-7">
       <h3 className="flex items-center gap-2.5 font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-bark-500">
-        <Icon className="size-4 text-forest-600" />
+        <Icon className="size-4 text-olive-600" />
         {title}
       </h3>
       <p className="mt-4 text-[15px] leading-relaxed text-bark-700">{children}</p>
@@ -276,7 +278,7 @@ function RelatedPackage({
   text: string;
 }) {
   return (
-    <article className="group relative flex h-full flex-col overflow-hidden rounded-[26px] border border-sand-300/60 bg-white transition-all duration-500 hover:-translate-y-1.5 hover:border-amber-brand/40 hover:shadow-[0_28px_60px_-24px_rgba(13,36,23,0.3)]">
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-[26px] border border-sand-300/60 bg-white transition-all duration-500 hover:-translate-y-1.5 hover:border-beige-brand/40 hover:shadow-[0_28px_60px_-24px_rgba(42,48,23,0.3)]">
       <div className="relative aspect-[16/10] overflow-hidden">
         <Image
           src={image}
@@ -290,7 +292,7 @@ function RelatedPackage({
         <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-bark-500">
           {meta}
         </p>
-        <h3 className="mt-2 text-lg leading-snug text-forest-950">
+        <h3 className="mt-2 text-lg leading-snug text-olive-950">
           <Link href={href}>
             {title}
             <span className="absolute inset-0" aria-hidden />
@@ -299,7 +301,7 @@ function RelatedPackage({
         <p className="mt-2.5 flex-1 text-[15px] leading-relaxed text-bark-700/80">
           {text}
         </p>
-        <span className="mt-5 text-sm font-bold text-forest-800 transition-colors group-hover:text-amber-700">
+        <span className="mt-5 text-sm font-bold text-olive-800 transition-colors group-hover:text-beige-700">
           Read more →
         </span>
       </div>

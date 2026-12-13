@@ -7,7 +7,8 @@ import { Reveal } from "@/components/ui";
 import { site, whatsappLink } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Book Your Tour",
+  alternates: { canonical: "/book" },
+  title: "Book a Tanzania Safari or Kilimanjaro Trek",
   description:
     "Tell us your dates, group and what you want to see. We reply within 24 hours with a tailored Tanzania safari or Kilimanjaro itinerary.",
 };
@@ -69,7 +70,7 @@ export default function BookPage() {
             <aside className="lg:col-span-4">
               <div className="space-y-5 lg:sticky lg:top-28">
                 <Reveal delay={0.06}>
-                  <div className="rounded-[26px] bg-forest-950 p-7">
+                  <div className="rounded-[26px] bg-olive-950 p-7">
                     <h2 className="text-2xl leading-snug text-sand-50">
                       Prefer to talk?
                     </h2>
@@ -90,7 +91,7 @@ export default function BookPage() {
                     </a>
                     <a
                       href={`mailto:${site.email}`}
-                      className="mt-3 inline-flex w-full items-center justify-center rounded-full border border-white/25 px-6 py-3.5 text-[15px] font-bold text-sand-50 transition-colors hover:border-amber-brand hover:text-amber-brand"
+                      className="mt-3 inline-flex w-full items-center justify-center rounded-full border border-white/25 px-6 py-3.5 text-[15px] font-bold text-sand-50 transition-colors hover:border-beige-brand hover:text-beige-brand"
                     >
                       {site.email}
                     </a>
@@ -101,11 +102,11 @@ export default function BookPage() {
                   <ul className="space-y-4 rounded-[26px] border border-sand-300/70 bg-white p-7">
                     {ASSURANCES.map((a) => (
                       <li key={a.title} className="flex gap-4">
-                        <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-amber-brand/15 text-amber-700">
+                        <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-beige-brand/15 text-beige-700">
                           <a.icon className="size-4" />
                         </span>
                         <span>
-                          <span className="block font-sans text-[15px] font-bold text-forest-950">
+                          <span className="block font-sans text-[15px] font-bold text-olive-950">
                             {a.title}
                           </span>
                           <span className="mt-0.5 block text-[14px] leading-relaxed text-bark-700/80">
@@ -132,7 +133,7 @@ export default function BookPage() {
                       ].map(([k, v]) => (
                         <div key={k} className="flex justify-between gap-4">
                           <dt className="text-bark-700">{k}</dt>
-                          <dd className="shrink-0 font-bold text-forest-900">{v}</dd>
+                          <dd className="shrink-0 font-bold text-olive-900">{v}</dd>
                         </div>
                       ))}
                     </dl>

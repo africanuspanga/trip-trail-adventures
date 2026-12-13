@@ -61,11 +61,11 @@ export const destinations: Destination[] = [
       },
       {
         heading: "The Great Migration",
-        text: "The park's defining spectacle is not a place but a movement. Roughly 1.3 million wildebeest, joined by some 250,000 zebra and several hundred thousand Thomson's gazelle, follow the rains in a clockwise circuit of about 800 kilometres each year. From December through March the herds gather on the short-grass plains of the south and Ndutu, where the volcanic soils are rich in calcium and phosphorus. Around half a million calves are born inside a three-week window in February, a survival strategy that swamps the predators with more prey than they can possibly take. By April and May the columns push west and north through the Western Corridor, crossing the crocodile-heavy Grumeti. From late June the herds mass on the banks of the Mara River in the far north, and the crossings begin: a churn of dust, water, hooves and Nile crocodile that is among the most raw and unforgettable sights in the natural world.",
+        text: "The Serengeti's best-known sight is a movement of animals. Roughly 1.3 million wildebeest, joined by some 250,000 zebra and several hundred thousand Thomson's gazelle, follow the rains in a clockwise circuit of about 800 kilometres each year. From December through March the herds gather on the short-grass plains of the south and Ndutu, where the volcanic soils are rich in calcium and phosphorus. Around half a million calves are born inside a three-week window in February, a survival strategy that swamps the predators with more prey than they can possibly take. By April and May the columns push west and north through the Western Corridor, crossing the crocodile-heavy Grumeti. From late June the herds mass on the banks of the Mara River in the far north, and the crossings begin: a churn of dust, water, hooves and Nile crocodile that few people forget.",
       },
       {
         heading: "Predators of the Seronera",
-        text: "Even when the migration is elsewhere, the Serengeti holds. The Seronera Valley in the central park is watered year-round by the Seronera River and its network of springs, which supports resident lion prides of remarkable size, some numbering more than twenty individuals. Leopard drape themselves along the sausage trees that follow the watercourses, and the open plains east towards Simba and Gol kopjes give cheetah the clean sightlines they need to hunt at speed. Spotted hyena, black-backed jackal, serval and bat-eared fox fill out the guild. The park's granite kopjes act as natural theatres: lions use them as lookouts and nurseries, hyrax and agama lizards sun on them, and the light at either end of the day makes them extraordinary to photograph.",
+        text: "Even when the migration is elsewhere, the Serengeti holds. The Seronera Valley in the central park is watered year-round by the Seronera River and its network of springs, which supports large resident lion prides, some with more than twenty lions. Leopard drape themselves along the sausage trees that follow the watercourses, and the open plains east towards Simba and Gol kopjes give cheetah the clean sightlines they need to hunt at speed. Spotted hyena, black-backed jackal, serval and bat-eared fox fill out the guild. The park's granite kopjes act as natural theatres: lions use them as lookouts and nurseries, hyrax and agama lizards sun on them, and the light at either end of the day makes them extraordinary to photograph.",
       },
       {
         heading: "Beyond the big cats",
@@ -73,7 +73,7 @@ export const destinations: Destination[] = [
       },
       {
         heading: "How we travel here",
-        text: "We work the Serengeti in sectors rather than treating it as one destination. Depending on the month, your itinerary is built around where the herds actually are: Ndutu and the southern plains in the calving months, the central Seronera for year-round resident game, and Kogatende and the Mara River in the northern season. Nights are spent in tented camps positioned to shorten your morning drives, so you are in the field at first light rather than still travelling towards it. Balloon safaris, guided walking sections and full-day drives with a packed lunch are all available on request, and every game drive runs in a 4WD pop-up roof Land Cruiser with a professional English-speaking driver-guide.",
+        text: "We plan the Serengeti sector by sector, because it is too big to treat as one place. Depending on the month, your itinerary is built around where the herds actually are: Ndutu and the southern plains in the calving months, the central Seronera for year-round resident game, and Kogatende and the Mara River in the northern season. Nights are spent in tented camps positioned to shorten your morning drives, so you are in the field at first light rather than still travelling towards it. Balloon safaris, guided walking sections and full-day drives with a packed lunch are all available on request, and every game drive runs in a 4WD pop-up roof Land Cruiser with a professional English-speaking driver-guide.",
       },
     ],
   },
@@ -185,7 +185,7 @@ export const destinations: Destination[] = [
       },
       {
         heading: "How we travel here",
-        text: "Tarangire's proximity to Arusha makes it the ideal opening act: a two-to-three-hour tarmac drive means you can be on a game drive on your first afternoon in Tanzania rather than spending the day in transit. We recommend a full day in the park rather than a passing visit, working the river circuit in the morning and pushing south towards the swamps in the afternoon, where vehicle traffic thins out and the landscape opens up. Game drives run in a 4WD pop-up roof Land Cruiser, and night stays are in lodges just outside the park boundary or in tented camps within it.",
+        text: "Tarangire is two to three hours from Arusha on tarmac, so you can be on a game drive on your first afternoon in Tanzania. We recommend a full day in the park rather than a passing visit, working the river circuit in the morning and pushing south towards the swamps in the afternoon, where vehicle traffic thins out and the landscape opens up. Game drives run in a 4WD pop-up roof Land Cruiser, and night stays are in lodges just outside the park boundary or in tented camps within it.",
       },
     ],
   },
@@ -233,11 +233,11 @@ export const destinations: Destination[] = [
       },
       {
         heading: "Lions in the trees, birds on the water",
-        text: "Beyond the forest the land opens onto floodplain, and this is where Manyara's most-discussed residents appear. The park's lions have a well-documented habit of resting in trees, stretched along the horizontal limbs of acacia and sausage trees several metres up. Theories range from escaping biting flies to catching a breeze to getting a better view of prey; whatever the reason, it makes for an unforgettable sighting. The lake edge itself is a birder's landscape: greater and lesser flamingo in shifting pink drifts, great white pelican, yellow-billed stork, African spoonbill, and, on the floodplain behind, ground hornbill and crowned crane. Over 400 species have been recorded here, and the mix of forest, wetland and woodland birds in one park is what makes it so productive.",
+        text: "Beyond the forest the land opens onto floodplain, and this is where Manyara's most-discussed residents appear. The park's lions have a well-documented habit of resting in trees, stretched along the horizontal limbs of acacia and sausage trees several metres up. Theories range from escaping biting flies to catching a breeze to getting a better view of prey. Nobody knows for sure, and guides still stop the vehicle every time they see one up a tree. The lake edge itself is a birder's landscape: greater and lesser flamingo in shifting pink drifts, great white pelican, yellow-billed stork, African spoonbill, and, on the floodplain behind, ground hornbill and crowned crane. Over 400 species have been recorded here, and the mix of forest, wetland and woodland birds in one park is what makes it so productive.",
       },
       {
         heading: "The canopy walkway",
-        text: "Manyara added something few African parks have: a treetop canopy walkway, a series of stable suspended bridges running some 370 metres through the forest at heights of up to 18 metres. It changes your relationship to the habitat entirely: you are at the level where the monkeys, hornbills, butterflies and epiphytes actually live, looking down on the forest floor rather than up at the leaves. It takes around an hour, requires no particular fitness, and is one of the few chances on the Northern Circuit to be out of the vehicle and on foot inside a park.",
+        text: "Manyara added something few African parks have: a treetop canopy walkway, a series of stable suspended bridges running some 370 metres through the forest at heights of up to 18 metres. It changes your relationship to the habitat entirely: you are at the level where the monkeys, hornbills, butterflies and epiphytes actually live, looking down on the forest floor. It takes around an hour, requires no particular fitness, and is one of the few chances on the Northern Circuit to be out of the vehicle and on foot inside a park.",
       },
       {
         heading: "How we travel here",
@@ -285,7 +285,7 @@ export const destinations: Destination[] = [
       },
       {
         heading: "Five worlds in five days",
-        text: "What makes the ascent extraordinary is not just the altitude but the compression of ecosystems. You begin in cultivated foothills, then enter montane rainforest: dripping, mossy, full of colobus monkey and turaco. Above about 2,800 metres the forest gives way to heather and alpine moorland, where giant groundsel and lobelia grow into forms that look almost prehistoric. Higher still comes high-altitude desert: a lunar saddle of scree, dust and wind between the peaks, where almost nothing grows and the temperature swings wildly between sun and shade. Finally, above 5,000 metres, the arctic zone: ice, rock, thin air and the shrinking glaciers of the crater rim. Walking from equatorial forest to arctic ice in under a week is a genuinely rare experience.",
+        text: "What surprises most climbers is how many ecosystems you pass through in a few days. You begin in cultivated foothills, then enter montane rainforest: dripping, mossy, full of colobus monkey and turaco. Above about 2,800 metres the forest gives way to heather and alpine moorland, where giant groundsel and lobelia grow into forms that look almost prehistoric. Higher still comes high-altitude desert: a lunar saddle of scree, dust and wind between the peaks, where almost nothing grows and the temperature swings wildly between sun and shade. Finally, above 5,000 metres, the arctic zone: ice, rock, thin air and the shrinking glaciers of the crater rim. Walking from equatorial forest to arctic ice in under a week is a genuinely rare experience.",
       },
       {
         heading: "Altitude is the real challenge",
@@ -297,7 +297,7 @@ export const destinations: Destination[] = [
       },
       {
         heading: "How we climb",
-        text: "Every Green Mile climb includes two nights of half-board en-suite accommodation, one before and one after the mountain, all Kilimanjaro National Park bookings and permits, a full crew of guides, cooks and porters, all camping and cooking equipment including sleeping bags and mats if you need them, all meals for climbers and crew, loan of additional warm clothing and gear, a pre-climb equipment check, a full safety briefing, transport to and from the trailheads and base camp support throughout. We follow KPAP guidelines on porter welfare and will advise you on tipping practice before you set off.",
+        text: "Every Trip Trail climb includes two nights of half-board en-suite accommodation, one before and one after the mountain, all Kilimanjaro National Park bookings and permits, a full crew of guides, cooks and porters, all camping and cooking equipment including sleeping bags and mats if you need them, all meals for climbers and crew, loan of additional warm clothing and gear, a pre-climb equipment check, a full safety briefing, transport to and from the trailheads and base camp support throughout. We follow KPAP guidelines on porter welfare and will advise you on tipping practice before you set off.",
       },
     ],
   },
@@ -346,7 +346,7 @@ export const destinations: Destination[] = [
       },
       {
         heading: "On foot",
-        text: "The other thing Nyerere offers that most Tanzanian parks do not is the walking safari. Setting out at first light with an armed ranger and your guide, you move quietly along game paths, reading tracks and dung and broken branches, stopping at secret waterholes. The pace and the perspective are completely different: you notice the smell of the miombo, the alarm calls, the size of an elephant footprint you are standing in. Encounters happen on the animals' terms rather than the vehicle's. Watching a family of elephant wallow and play, entirely unaware you are there, is a more intimate thing than any drive can deliver.",
+        text: "The other thing Nyerere offers that most Tanzanian parks do not is the walking safari. Setting out at first light with an armed ranger and your guide, you move quietly along game paths, reading tracks and dung and broken branches, stopping at secret waterholes. The pace and the perspective are completely different: you notice the smell of the miombo, the alarm calls, the size of an elephant footprint you are standing in. The animals set the distance. Watching a family of elephant wallow and play, entirely unaware you are there, is a more intimate thing than any drive can deliver.",
       },
       {
         heading: "What lives here",
@@ -354,7 +354,7 @@ export const destinations: Destination[] = [
       },
       {
         heading: "How we travel here",
-        text: "Nyerere is best approached as a three-part experience rather than a series of game drives: a boat safari on the Rufiji, an early-morning walking safari, and full-day drives across the northern sector. Our itineraries build all three in, and combine the park with Mikumi, Udzungwa or Ruaha for a fuller Southern Circuit. The drive from Dar es Salaam is three to four hours, which makes it the most accessible true wilderness in the country. Accommodation is in tented camps close to the river or lakes, so you fall asleep to hippo.",
+        text: "We plan Nyerere in three parts: a boat safari on the Rufiji, an early-morning walking safari, and full-day drives across the northern sector. Our itineraries build all three in, and combine the park with Mikumi, Udzungwa or Ruaha for a fuller Southern Circuit. The drive from Dar es Salaam is three to four hours, which makes it the most accessible true wilderness in the country. Accommodation is in tented camps close to the river or lakes, so you fall asleep to hippo.",
       },
     ],
   },
@@ -388,7 +388,7 @@ export const destinations: Destination[] = [
       "A transition zone where two of Africa's faunal regions meet",
     ],
     bestTime:
-      "June to October, when animals concentrate on the dwindling Great Ruaha River. The green season is spectacular for birds and scenery.",
+      "June to October, when animals concentrate on the dwindling Great Ruaha River. The green season is best for birds and scenery.",
     gettingThere:
       "A 5–6 hour drive from Mikumi via Iringa, or a scheduled flight from Dar es Salaam to Msembe airstrip.",
     body: [
@@ -450,7 +450,7 @@ export const destinations: Destination[] = [
     body: [
       {
         heading: "The park that makes safari easy",
-        text: "Mikumi's great advantage is that it is genuinely close. From Dar es Salaam you can take the early SGR train to Morogoro, be collected at the station, drive two hours and be on a game drive by lunchtime the same day. That accessibility means Mikumi does the job no other Tanzanian park can: it turns a two-day window into a real safari rather than a rushed compromise. At 3,230 square kilometres it is also large enough to be a serious wildlife destination in its own right, and it borders Nyerere National Park, so the two share an ecosystem and animals move between them.",
+        text: "Mikumi's great advantage is that it is genuinely close. From Dar es Salaam you can take the early SGR train to Morogoro, be collected at the station, drive two hours and be on a game drive by lunchtime the same day. That accessibility means Mikumi does the job no other Tanzanian park can: with two days you still get a proper safari. At 3,230 square kilometres it is also large enough to be a serious wildlife destination in its own right, and it borders Nyerere National Park, so the two share an ecosystem and animals move between them.",
       },
       {
         heading: "The Mkata floodplain",
@@ -570,7 +570,7 @@ export const destinations: Destination[] = [
       },
       {
         heading: "What lives on land",
-        text: "The savanna and coastal thicket support elephant, buffalo, giraffe, common waterbuck, hartebeest, reedbuck, bohor reedbuck, warthog, yellow baboon and both blue and vervet monkeys. Saadani is also one of the few places to look for the rare and localised Roosevelt's sable antelope. Lion and leopard are present but genuinely scarce and shy; this is not a park you visit for guaranteed big-cat sightings. Wildlife densities are lower than Mikumi or Nyerere, and the pleasure of Saadani lies in the setting, the quiet and the combination of habitats rather than in ticking off the Big Five.",
+        text: "The savanna and coastal thicket support elephant, buffalo, giraffe, common waterbuck, hartebeest, reedbuck, bohor reedbuck, warthog, yellow baboon and both blue and vervet monkeys. Saadani is also one of the few places to look for the rare and localised Roosevelt's sable antelope. Lion and leopard are present but genuinely scarce and shy; this is not a park you visit for guaranteed big-cat sightings. Wildlife densities are lower than Mikumi or Nyerere, and people come to Saadani for the beach-meets-bush setting and the quiet. It is the wrong park for ticking off the Big Five.",
       },
       {
         heading: "Turtles and the beach",
@@ -631,7 +631,7 @@ export const destinations: Destination[] = [
       },
       {
         heading: "The feel of the place",
-        text: "Katavi's landscape moves between vast open floodplain, dense miombo woodland, seasonal lakes fringed with borassus palms, and belts of acacia along the watercourses. Because so few vehicles use the tracks, the game is genuinely wild, and animals react to a vehicle as they would to any large unfamiliar object, which changes the character of every sighting. Birdlife is excellent, with over 400 species including saddle-billed stork, open-billed stork, African fish eagle, bee-eater colonies and, on the drying pans, spectacular numbers of waders and storks feeding on stranded fish.",
+        text: "Katavi's landscape moves between vast open floodplain, dense miombo woodland, seasonal lakes fringed with borassus palms, and belts of acacia along the watercourses. Because so few vehicles use the tracks, the game is genuinely wild, and animals react to a vehicle as they would to any large unfamiliar object, which changes the character of every sighting. Birdlife is excellent, with over 400 species including saddle-billed stork, open-billed stork, African fish eagle, bee-eater colonies and, on the drying pans, thousands of waders and storks feeding on stranded fish.",
       },
       {
         heading: "How we travel here",
@@ -675,7 +675,7 @@ export const destinations: Destination[] = [
     body: [
       {
         heading: "Where our understanding of chimpanzees began",
-        text: "In July 1960 a 26-year-old with no formal scientific training set up a tent on the shore of Lake Tanganyika and began watching chimpanzees. Within months Jane Goodall had observed a chimpanzee stripping a twig to fish termites from a mound (tool-making, until then assumed to be uniquely human) and Louis Leakey famously responded that we must now redefine tool, redefine man, or accept chimpanzees as human. The research she started has run continuously ever since, making Gombe's chimpanzees the longest-studied wild primate population in the world. Visiting is not just a wildlife experience; it is standing in the place where our idea of what separates us from other animals had to be rewritten.",
+        text: "In July 1960 a 26-year-old with no formal scientific training set up a tent on the shore of Lake Tanganyika and began watching chimpanzees. Within months Jane Goodall had observed a chimpanzee stripping a twig to fish termites from a mound (tool-making, until then assumed to be uniquely human) and Louis Leakey famously responded that we must now redefine tool, redefine man, or accept chimpanzees as human. The research she started has run continuously ever since, making Gombe's chimpanzees the longest-studied wild primate population in the world. This is where Jane Goodall's work changed what scientists thought separates humans from other animals.",
       },
       {
         heading: "The park itself",
@@ -683,7 +683,7 @@ export const destinations: Destination[] = [
       },
       {
         heading: "Trekking the Kasekela community",
-        text: "The habituated Kasekela community is the group visitors track. You set out early with a park guide who knows the previous day's movements, listening for pant-hoots and the drumming of hands on buttress roots. When you find them, the hour you are permitted with them is remarkable: infants wrestling, adults grooming in long companionable sessions, mothers carrying young on their backs, adolescents testing the hierarchy. Because these animals have been observed for six decades, individuals are known by name across generations, and your guide can tell you exactly who you are looking at and how they are related. Sightings are not guaranteed, since these are wild animals in dense forest, but success rates are high.",
+        text: "The habituated Kasekela community is the group visitors track. You set out early with a park guide who knows the previous day's movements, listening for pant-hoots and the drumming of hands on buttress roots. When you find them, you get one hour with them: infants wrestling, adults grooming in long companionable sessions, mothers carrying young on their backs, adolescents testing the hierarchy. Because these animals have been observed for six decades, individuals are known by name across generations, and your guide can tell you exactly who you are looking at and how they are related. Sightings are not guaranteed, since these are wild animals in dense forest, but success rates are high.",
       },
       {
         heading: "The rest of the forest",

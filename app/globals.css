@@ -1,36 +1,39 @@
 @import "tailwindcss";
 
 @theme {
-  /* ── Brand ─────────────────────────────────────────────── */
-  --color-amber-brand: #f6ba32;
-  --color-amber-50: #fefaf0;
-  --color-amber-100: #fdf2d8;
-  --color-amber-200: #fbe3ac;
-  --color-amber-300: #f9d071;
-  --color-amber-400: #f6ba32;
-  --color-amber-500: #eda617;
-  --color-amber-600: #d18a0d;
-  --color-amber-700: #a1650f;
-  --color-amber-800: #7c4e14;
+  /* ── Brand: matte military green + beige ─────────────────
+     olive-700 is the brand green (#4B5320); beige-brand the brand beige.
+     The darker olive steps carry dark sections; beige-600+ are tan tones
+     dark enough to read as text on the light sand background. */
+  --color-beige-brand: #d8c7a3;
+  --color-beige-50: #faf7f0;
+  --color-beige-100: #f3ecdd;
+  --color-beige-200: #e9dec6;
+  --color-beige-300: #e2d4b6;
+  --color-beige-400: #d8c7a3;
+  --color-beige-500: #bfa878;
+  --color-beige-600: #98804f;
+  --color-beige-700: #76633c;
+  --color-beige-800: #594a2d;
 
-  /* ── Forest greens (primary dark) ──────────────────────── */
-  --color-forest-950: #08170e;
-  --color-forest-900: #0d2417;
-  --color-forest-800: #12351f;
-  --color-forest-700: #1a4a2c;
-  --color-forest-600: #23603a;
-  --color-forest-500: #2f7a4a;
-  --color-forest-400: #4e9c68;
-  --color-forest-300: #85bd97;
+  /* ── Military greens (primary dark) ────────────────────── */
+  --color-olive-950: #2a3017;
+  --color-olive-900: #343b1c;
+  --color-olive-800: #3f4720;
+  --color-olive-700: #4b5320;
+  --color-olive-600: #5a6430;
+  --color-olive-500: #6e7a40;
+  --color-olive-400: #8e9a62;
+  --color-olive-300: #b5bd94;
 
   /* ── Earth / bark ──────────────────────────────────────── */
-  --color-bark-900: #241a12;
-  --color-bark-800: #3a2a1d;
-  --color-bark-700: #4d3826;
-  --color-bark-600: #6b4f36;
-  --color-bark-500: #8a694a;
-  --color-bark-400: #ab8b6b;
-  --color-bark-300: #c9ae92;
+  --color-bark-900: #22221a;
+  --color-bark-800: #343327;
+  --color-bark-700: #474532;
+  --color-bark-600: #5f5c45;
+  --color-bark-500: #7c785d;
+  --color-bark-400: #9d987c;
+  --color-bark-300: #bfba9f;
 
   /* ── Sand / cream neutrals ─────────────────────────────── */
   --color-sand-50: #fdfbf7;
@@ -70,8 +73,8 @@
   }
 
   ::selection {
-    background: var(--color-amber-brand);
-    color: var(--color-forest-950);
+    background: var(--color-beige-brand);
+    color: var(--color-olive-950);
   }
 
   h1,
@@ -89,7 +92,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-amber-brand);
+    outline: 2px solid var(--color-beige-brand);
     outline-offset: 3px;
     border-radius: 4px;
   }
@@ -120,7 +123,7 @@
     }
   }
 
-  /* Eyebrow label with amber rule */
+  /* Eyebrow label with beige rule */
   .eyebrow {
     display: inline-flex;
     align-items: center;
@@ -134,7 +137,7 @@
     content: "";
     width: 1.75rem;
     height: 2px;
-    background: var(--color-amber-brand);
+    background: var(--color-beige-brand);
     flex: none;
   }
 
@@ -183,7 +186,7 @@
 }
 
 /* ── Marquee (partner logos) ─────────────────────────────── */
-@keyframes gm-marquee {
+@keyframes tt-marquee {
   from {
     transform: translateX(0);
   }
@@ -192,11 +195,11 @@
   }
 }
 .animate-marquee {
-  animation: gm-marquee var(--marquee-duration, 42s) linear infinite;
+  animation: tt-marquee var(--marquee-duration, 42s) linear infinite;
 }
 
 /* ── Slow ambient drift for decorative layers ────────────── */
-@keyframes gm-float {
+@keyframes tt-float {
   0%,
   100% {
     transform: translateY(0);
@@ -206,7 +209,7 @@
   }
 }
 .animate-float {
-  animation: gm-float 7s var(--ease-in-out-soft) infinite;
+  animation: tt-float 7s var(--ease-in-out-soft) infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {

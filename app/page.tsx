@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -16,6 +17,10 @@ import { ArrowLink, ButtonLink, Reveal, SectionHeading } from "@/components/ui";
 import { destinations } from "@/lib/destinations";
 import { featuredPackages } from "@/lib/packages";
 import { routes } from "@/lib/kilimanjaro";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 const NORTH = featuredPackages("Northern Circuit", 3);
 const SOUTH = featuredPackages("Southern Circuit", 3);
@@ -101,7 +106,7 @@ export default function HomePage() {
 function AboutSection() {
   return (
     <section className="relative overflow-hidden bg-sand-50 py-20 md:py-28 lg:py-32">
-      <div className="pointer-events-none absolute -left-40 top-24 size-[30rem] rounded-full bg-[radial-gradient(circle,rgba(246,186,50,0.1),transparent_65%)]" />
+      <div className="pointer-events-none absolute -left-40 top-24 size-[30rem] rounded-full bg-[radial-gradient(circle,rgba(216,199,163,0.1),transparent_65%)]" />
 
       <div className="shell relative">
         <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
@@ -128,8 +133,8 @@ function AboutSection() {
                 />
               </div>
 
-              <div className="absolute -left-4 top-8 hidden rounded-2xl bg-forest-950 px-5 py-4 shadow-2xl lg:block xl:-left-10">
-                <p className="font-display text-4xl leading-none text-amber-brand">
+              <div className="absolute -left-4 top-8 hidden rounded-2xl bg-olive-950 px-5 py-4 shadow-2xl lg:block xl:-left-10">
+                <p className="font-display text-4xl leading-none text-beige-brand">
                   20+
                 </p>
                 <p className="mt-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-sand-100/70">
@@ -144,17 +149,17 @@ function AboutSection() {
           {/* Copy */}
           <div>
             <Reveal>
-              <p className="eyebrow text-bark-600">About Green Mile</p>
+              <p className="eyebrow text-bark-600">About Trip Trail</p>
             </Reveal>
             <Reveal delay={0.06}>
-              <h2 className="mt-4 text-4xl leading-[1.05] text-forest-950 sm:text-5xl lg:text-[3.4rem]">
+              <h2 className="mt-4 text-4xl leading-[1.05] text-olive-950 sm:text-5xl lg:text-[3.4rem]">
                 Tanzania, shown to you by the people who live here.
               </h2>
             </Reveal>
             <Reveal delay={0.12}>
               <div className="mt-6 space-y-4 text-[17px] leading-relaxed text-bark-700/85">
                 <p>
-                  Green Mile Safari is a Tanzanian tour operator working across
+                  Trip Trail Adventures is an Arusha-based tour operator working across
                   the whole country: the famous Northern Circuit parks around
                   Arusha, the wild and quiet Southern and Western Circuit, the six
                   routes up Kilimanjaro, and the beaches of Zanzibar.
@@ -173,10 +178,10 @@ function AboutSection() {
               <ul className="mt-10 grid gap-6 sm:grid-cols-2">
                 {PILLARS.map((p) => (
                   <li key={p.title}>
-                    <span className="grid size-11 place-items-center rounded-xl bg-forest-900 text-amber-brand">
+                    <span className="grid size-11 place-items-center rounded-xl bg-olive-900 text-beige-brand">
                       <p.icon className="size-5" />
                     </span>
-                    <h3 className="mt-4 font-sans text-[15px] font-bold text-forest-950">
+                    <h3 className="mt-4 font-sans text-[15px] font-bold text-olive-950">
                       {p.title}
                     </h3>
                     <p className="mt-1.5 text-[15px] leading-relaxed text-bark-700/80">
@@ -193,7 +198,7 @@ function AboutSection() {
                   More about us
                 </ButtonLink>
                 <span className="inline-flex items-center gap-2 text-sm font-semibold text-bark-600">
-                  <ShieldCheck className="size-4 text-forest-600" />
+                  <ShieldCheck className="size-4 text-olive-600" />
                   Licensed &amp; TANAPA-registered operator
                 </span>
               </div>
@@ -208,8 +213,8 @@ function AboutSection() {
 /* ════════════════════════════ PACKAGES ══════════════════════════════════ */
 function PackagesSection() {
   return (
-    <section className="grain relative overflow-hidden bg-forest-950 py-20 md:py-28 lg:py-32">
-      <div className="pointer-events-none absolute right-0 top-0 size-[42rem] translate-x-1/3 -translate-y-1/3 rounded-full bg-[radial-gradient(circle,rgba(47,122,74,0.3),transparent_65%)]" />
+    <section className="grain relative overflow-hidden bg-olive-950 py-20 md:py-28 lg:py-32">
+      <div className="pointer-events-none absolute right-0 top-0 size-[42rem] translate-x-1/3 -translate-y-1/3 rounded-full bg-[radial-gradient(circle,rgba(110,122,64,0.3),transparent_65%)]" />
 
       <div className="shell relative">
         <SectionHeading
@@ -219,7 +224,7 @@ function PackagesSection() {
             <>
               Two circuits.
               <br />
-              <span className="text-amber-brand">Two different Tanzanias.</span>
+              <span className="text-beige-brand">Two different Tanzanias.</span>
             </>
           }
           intro="The north is the Tanzania of the postcards: the Serengeti, the crater, the migration. The south is bigger, wilder and almost empty, with boat safaris and walking safaris the north can't offer. We run both."
@@ -290,7 +295,7 @@ function DestinationsSection() {
           eyebrow="Destinations"
           title={
             <>
-              Where you&apos;ll actually <em className="not-italic text-amber-600">go</em>.
+              Where you&apos;ll actually <em className="not-italic text-beige-600">go</em>.
             </>
           }
           intro="Thirteen national parks, one collapsed volcano, Africa's highest mountain and an island of spice. Read about each one before you choose."
@@ -313,7 +318,7 @@ function DestinationsSection() {
 /* ═══════════════════════════ KILIMANJARO ════════════════════════════════ */
 function KilimanjaroSection() {
   return (
-    <section className="grain relative isolate overflow-hidden bg-forest-950 py-20 md:py-28 lg:py-32">
+    <section className="grain relative isolate overflow-hidden bg-olive-950 py-20 md:py-28 lg:py-32">
       {/* Summit photograph, held far back so the copy stays readable */}
       <Image
         src="/images/kilimanjaro-aerial-crater.jpg"
@@ -322,8 +327,8 @@ function KilimanjaroSection() {
         sizes="100vw"
         className="-z-10 object-cover opacity-30"
       />
-      <div className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-b from-forest-950 via-forest-950/85 to-forest-950" />
-      <div className="pointer-events-none absolute left-0 top-1/4 -z-10 size-[38rem] -translate-x-1/3 rounded-full bg-[radial-gradient(circle,rgba(246,186,50,0.14),transparent_65%)]" />
+      <div className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-b from-olive-950 via-olive-950/85 to-olive-950" />
+      <div className="pointer-events-none absolute left-0 top-1/4 -z-10 size-[38rem] -translate-x-1/3 rounded-full bg-[radial-gradient(circle,rgba(216,199,163,0.14),transparent_65%)]" />
 
       <div className="shell relative">
         <SectionHeading
@@ -333,10 +338,10 @@ function KilimanjaroSection() {
             <>
               5,895 metres.
               <br />
-              <span className="text-amber-brand">Six ways to the top.</span>
+              <span className="text-beige-brand">Six ways to the top.</span>
             </>
           }
-          intro="The tallest free-standing mountain on earth, and the only peak of its size an ordinary walker can reach the summit of. No ropes, no ice axes. Just the right route, enough days on the hill and a crew that knows the mountain."
+          intro="The tallest free-standing mountain on earth, and the only peak of its size an ordinary walker can reach the summit of. You need no ropes or ice axes, only the right route, enough days on the hill and a crew that knows the mountain."
           action={{ href: "/kilimanjaro", label: "All six routes" }}
         />
 
@@ -344,11 +349,11 @@ function KilimanjaroSection() {
         <Reveal delay={0.1}>
           <dl className="mt-14 grid grid-cols-2 gap-px overflow-hidden rounded-[26px] border border-white/12 bg-white/12 lg:grid-cols-4">
             {KILI_FACTS.map((f) => (
-              <div key={f.label} className="bg-forest-950/90 px-6 py-7">
+              <div key={f.label} className="bg-olive-950/90 px-6 py-7">
                 <dt className="text-[10px] font-bold uppercase tracking-[0.16em] text-sand-100/45">
                   {f.label}
                 </dt>
-                <dd className="mt-2.5 font-display text-3xl leading-none text-amber-brand">
+                <dd className="mt-2.5 font-display text-3xl leading-none text-beige-brand">
                   {f.value}
                 </dd>
                 <p className="mt-2.5 text-[13px] leading-relaxed text-sand-100/60">
@@ -396,7 +401,7 @@ function KilimanjaroSection() {
                   className="flex items-start gap-2.5 text-[15px] leading-relaxed text-sand-100/80"
                 >
                   <Check
-                    className="mt-1 size-4 shrink-0 text-amber-brand"
+                    className="mt-1 size-4 shrink-0 text-beige-brand"
                     strokeWidth={3}
                   />
                   {item}
@@ -405,7 +410,7 @@ function KilimanjaroSection() {
             </ul>
             <Link
               href="/kilimanjaro"
-              className="inline-flex shrink-0 items-center justify-center gap-2.5 rounded-full bg-amber-brand px-7 py-3.5 text-[15px] font-bold text-forest-950 transition-all hover:-translate-y-0.5 hover:bg-amber-300"
+              className="inline-flex shrink-0 items-center justify-center gap-2.5 rounded-full bg-beige-brand px-7 py-3.5 text-[15px] font-bold text-olive-950 transition-all hover:-translate-y-0.5 hover:bg-beige-300"
             >
               <Mountain className="size-4" />
               Plan your climb

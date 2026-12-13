@@ -65,14 +65,14 @@ export function SectionHeading({
     >
       <div className={align === "center" ? "max-w-2xl" : "max-w-2xl"}>
         <Reveal>
-          <p className={`eyebrow ${dark ? "text-amber-brand" : "text-bark-600"}`}>
+          <p className={`eyebrow ${dark ? "text-beige-brand" : "text-bark-600"}`}>
             {eyebrow}
           </p>
         </Reveal>
         <Reveal delay={0.06}>
           <h2
             className={`mt-4 text-4xl leading-[1.05] sm:text-5xl lg:text-[3.4rem] ${
-              dark ? "text-sand-50" : "text-forest-950"
+              dark ? "text-sand-50" : "text-olive-950"
             }`}
           >
             {title}
@@ -118,8 +118,8 @@ export function ArrowLink({
       href={href}
       className={`group inline-flex shrink-0 items-center gap-3 rounded-full border px-6 py-3 text-sm font-bold transition-colors ${
         dark
-          ? "border-white/25 text-sand-50 hover:border-amber-brand hover:text-amber-brand"
-          : "border-forest-950/15 text-forest-950 hover:border-amber-brand hover:bg-amber-brand/10"
+          ? "border-white/25 text-sand-50 hover:border-beige-brand hover:text-beige-brand"
+          : "border-olive-950/15 text-olive-950 hover:border-beige-brand hover:bg-beige-brand/10"
       }`}
     >
       {children}
@@ -137,15 +137,18 @@ export function ButtonLink({
 }: {
   href: string;
   children: React.ReactNode;
-  variant?: "primary" | "outline" | "dark";
+  /** primary = beige, for dark backgrounds; solid = brand green, for light ones. */
+  variant?: "primary" | "solid" | "outline" | "dark";
   className?: string;
 }) {
   const styles = {
     primary:
-      "bg-amber-brand text-forest-950 shadow-lg shadow-amber-brand/25 hover:bg-amber-300 hover:shadow-xl hover:shadow-amber-brand/35",
+      "bg-beige-brand text-olive-950 shadow-lg shadow-beige-brand/25 hover:bg-beige-300 hover:shadow-xl hover:shadow-beige-brand/35",
+    solid:
+      "bg-olive-700 text-sand-50 shadow-lg shadow-olive-900/20 hover:bg-olive-800",
     outline:
-      "border border-white/30 text-white backdrop-blur-sm hover:border-amber-brand hover:bg-white/10",
-    dark: "bg-forest-900 text-sand-50 hover:bg-forest-800",
+      "border border-white/30 text-white backdrop-blur-sm hover:border-beige-brand hover:bg-white/10",
+    dark: "bg-olive-900 text-sand-50 hover:bg-olive-800",
   }[variant];
 
   return (
@@ -165,12 +168,12 @@ export function Chip({
   tone = "light",
 }: {
   children: React.ReactNode;
-  tone?: "light" | "dark" | "amber";
+  tone?: "light" | "dark" | "beige";
 }) {
   const styles = {
     light: "bg-sand-100 text-bark-700 border-sand-300",
     dark: "bg-white/10 text-sand-100 border-white/15",
-    amber: "bg-amber-brand/15 text-amber-800 border-amber-brand/30",
+    beige: "bg-beige-brand/15 text-beige-800 border-beige-brand/30",
   }[tone];
   return (
     <span

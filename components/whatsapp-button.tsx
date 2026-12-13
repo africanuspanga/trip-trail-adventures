@@ -31,7 +31,7 @@ export function WhatsAppButton() {
           whileTap={{ scale: 0.94 }}
           className="group fixed bottom-5 right-5 z-40 flex items-center gap-3 md:bottom-7 md:right-7"
         >
-          <span className="pointer-events-none hidden rounded-full bg-forest-950/92 px-4 py-2 text-sm font-semibold text-sand-50 opacity-0 shadow-xl backdrop-blur transition-opacity duration-300 group-hover:opacity-100 md:block">
+          <span className="pointer-events-none hidden rounded-full bg-olive-950/92 px-4 py-2 text-sm font-semibold text-sand-50 opacity-0 shadow-xl backdrop-blur transition-opacity duration-300 group-hover:opacity-100 md:block">
             Chat with us
           </span>
           {/* The PNG is already a finished circular icon — it is the whole

@@ -36,7 +36,7 @@ export function Hero() {
   return (
     <section
       ref={sectionRef}
-      className="relative h-[100svh] min-h-[620px] w-full overflow-hidden bg-forest-950"
+      className="relative h-[100svh] min-h-[620px] w-full overflow-hidden bg-olive-950"
     >
       {/* ── Video layer ─────────────────────────────────────────────── */}
       <motion.div style={{ y: videoY }} className="absolute inset-0 -bottom-[18%]">
@@ -71,9 +71,9 @@ export function Hero() {
       </motion.div>
 
       {/* ── Scrims ──────────────────────────────────────────────────── */}
-      <div className="absolute inset-0 bg-gradient-to-b from-forest-950/72 via-forest-950/38 to-forest-950/92" />
+      <div className="absolute inset-0 bg-gradient-to-b from-olive-950/72 via-olive-950/38 to-olive-950/92" />
       {/* Symmetric side scrim, so centred copy sits on an even ground */}
-      <div className="absolute inset-0 bg-gradient-to-r from-forest-950/60 via-forest-950/20 to-forest-950/60" />
+      <div className="absolute inset-0 bg-gradient-to-r from-olive-950/60 via-olive-950/20 to-olive-950/60" />
       <div className="grain absolute inset-0" />
 
       {/* ── Content ─────────────────────────────────────────────────── */}
@@ -119,7 +119,7 @@ export function Hero() {
                       duration: 1,
                       ease: [0.16, 1, 0.3, 1],
                     }}
-                    className="inline-block text-[clamp(3.6rem,16.4vw,14.5rem)] text-amber-brand [text-shadow:0_10px_60px_rgba(246,186,50,0.25)]"
+                    className="inline-block text-[clamp(3.6rem,16.4vw,14.5rem)] text-beige-brand [text-shadow:0_10px_60px_rgba(216,199,163,0.25)]"
                   >
                     {c}
                   </motion.span>
@@ -137,14 +137,14 @@ export function Hero() {
           >
             <Link
               href="/packages"
-              className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-amber-brand px-8 py-4 text-[15px] font-bold text-forest-950 shadow-2xl shadow-amber-brand/25 transition-all duration-300 hover:-translate-y-0.5 hover:bg-amber-300"
+              className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-beige-brand px-8 py-4 text-[15px] font-bold text-olive-950 shadow-2xl shadow-beige-brand/25 transition-all duration-300 hover:-translate-y-0.5 hover:bg-beige-300"
             >
               Explore Safaris
               <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" />
             </Link>
             <Link
               href="/book"
-              className="group inline-flex items-center justify-center gap-2.5 rounded-full border border-white/30 bg-white/5 px-8 py-4 text-[15px] font-bold text-white backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-amber-brand hover:bg-white/10"
+              className="group inline-flex items-center justify-center gap-2.5 rounded-full border border-white/30 bg-white/5 px-8 py-4 text-[15px] font-bold text-white backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-beige-brand hover:bg-white/10"
             >
               <Play className="size-3.5 fill-current" />
               Book Now

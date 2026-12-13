@@ -1,9 +1,11 @@
-# Green Mile Safari
+# Trip Trail Adventures
 
-Marketing site for Green Mile Safari, a Tanzanian tour operator running Northern
-and Southern Circuit safaris, Kilimanjaro treks and Zanzibar extensions.
+Marketing site for Trip Trail Adventures, an Arusha-based tour operator running
+Northern and Southern Circuit safaris, Kilimanjaro treks and Zanzibar extensions.
 
-Built with **Next.js 16.2** (App Router), TypeScript, Tailwind CSS v4 and Motion.
+Production: https://www.triptrailadventure.com
+
+Built with **Next.js 16.5** (App Router), TypeScript, Tailwind CSS v4 and Motion.
 
 ## Running it
 
@@ -28,15 +30,16 @@ app/
   kilimanjaro/[slug]/         Stage-by-stage route detail
   contact/                    Contact channels plus the enquiry form
   book/                       The booking form
+  privacy/                    Privacy policy (linked from the footer and the booking form)
   actions.ts                  submitBooking server action
 components/                   Header, footer, hero, cards, forms, shared UI
 lib/
-  site.ts                     Contact details, nav, partner and payment logos
+  site.ts                     Contact details, social profiles, nav, partner and payment logos
   destinations.ts             Destination content
   packages.ts                 Safari itineraries
   kilimanjaro.ts              Kilimanjaro routes
 public/
-  brand/                      Logo, favicon, WhatsApp icon
+  brand/                      WhatsApp icon
   images/                     Photography
   logos/partners|payments/    Recommended-by and payment logos
   video/                      hero.mp4, hero-mobile.mp4, hero-poster.jpg
@@ -55,7 +58,7 @@ public/
 `submitBooking` in `app/actions.ts` validates the form, then:
 
 1. If `RESEND_API_KEY` is set, emails the enquiry to `BOOKING_TO_EMAIL`
-   (defaults to `info@greenmile.net`) with the sender's address as reply-to.
+   (defaults to `info@triptrailadventure.com`) with the sender's address as reply-to.
 2. Otherwise it logs the enquiry server-side.
 
 Either way the visitor gets a reference number and WhatsApp / email fallbacks,
@@ -83,15 +86,24 @@ ffmpeg -i hero-video-original.mp4 -vf "crop=1920:968:0:56,scale=1600:-2" \
 
 ## Brand
 
-| Token          | Value     | Use                                    |
-| -------------- | --------- | -------------------------------------- |
-| `amber-brand`  | `#f6ba32` | Primary brand accent, CTAs, highlights |
-| `forest-950`   | `#08170e` | Dark sections, header, footer          |
-| `bark-700`     | `#4d3826` | Body copy on light backgrounds         |
-| `sand-50`      | `#fdfbf7` | Page background                        |
+| Token          | Value     | Use                                         |
+| -------------- | --------- | ------------------------------------------- |
+| `olive-700`    | `#4b5320` | Brand military green; buttons on light bg   |
+| `olive-950`    | `#2a3017` | Dark sections, header, footer               |
+| `beige-brand`  | `#d8c7a3` | Brand beige; accents and buttons on dark bg |
+| `bark-700`     | `#474532` | Body copy on light backgrounds              |
+| `sand-50`      | `#fdfbf7` | Page background                             |
 
 Display type is Fraunces, UI type is Manrope, both via `next/font`.
 
+The logo is currently a text wordmark (`components/logo.tsx`) until the final
+artwork is approved. The favicon (`app/icon.svg`), Apple touch icon
+(`app/apple-icon.tsx`) and default share image (`app/opengraph-image.tsx`) use
+the same colours.
+
+Social icons render unlinked until a profile URL is added to `socials` in
+`lib/site.ts`; adding one also lists it in the organisation JSON-LD.
+
 ## Contact
 
-Phone / WhatsApp **+255 765 603 466** · **info@greenmile.net**
+Phone / WhatsApp **+255 765 603 466** · **info@triptrailadventure.com** · Arusha, Tanzania

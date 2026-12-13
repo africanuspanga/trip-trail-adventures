@@ -13,9 +13,10 @@ import {
 } from "@/lib/kilimanjaro";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/kilimanjaro" },
   title: "Kilimanjaro Trekking",
   description:
-    "Six routes to Uhuru Peak: Lemosho, Machame, Marangu, Rongai and Umbwe. Day-by-day trekking times, altitude gains and climatic zones, with everything included from trailhead to summit.",
+    "Climb Kilimanjaro from Arusha on the Lemosho, Machame, Marangu, Rongai (5 or 6 day) or Umbwe route. Day-by-day walking times, altitudes and what is included.",
 };
 
 const ZONES = [
@@ -57,7 +58,7 @@ export default function KilimanjaroPage() {
             Six ways up.
           </>
         }
-        intro="The tallest free-standing mountain in the world, and the only one of its size that ordinary people can walk to the top of. No ropes, no ice axes. Just the right route, enough days and a crew that knows what it's doing."
+        intro="The tallest free-standing mountain in the world, and the only one of its size that ordinary people can walk to the top of. You need no ropes or ice axes, only the right route, enough days and a crew that knows what it's doing."
         image="/images/kilimanjaro-aerial-crater.jpg"
         size="tall"
         crumbs={[{ label: "Kilimanjaro" }]}
@@ -69,18 +70,18 @@ export default function KilimanjaroPage() {
           <SectionHeading
             eyebrow="The ascent"
             title="Five climatic zones, in under a week."
-            intro="Kilimanjaro's real strangeness isn't the height. It's the compression. You walk from equatorial rainforest to arctic ice in a handful of days, passing through worlds that would normally be thousands of kilometres apart."
+            intro="What surprises people on Kilimanjaro is how fast the climate changes. You walk from equatorial rainforest to arctic ice in a handful of days, passing through worlds that would normally be thousands of kilometres apart."
           />
 
           <ul className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {ZONES.map((z, i) => (
               <Reveal key={z.name} as="li" delay={i * 0.08}>
                 <div className="h-full rounded-[26px] border border-sand-300/70 bg-white p-7">
-                  <span className="grid size-12 place-items-center rounded-2xl bg-forest-900 text-amber-brand">
+                  <span className="grid size-12 place-items-center rounded-2xl bg-olive-900 text-beige-brand">
                     <z.icon className="size-5" />
                   </span>
-                  <h3 className="mt-5 text-xl text-forest-950">{z.name}</h3>
-                  <p className="mt-1 text-[13px] font-bold uppercase tracking-[0.12em] text-amber-700">
+                  <h3 className="mt-5 text-xl text-olive-950">{z.name}</h3>
+                  <p className="mt-1 text-[13px] font-bold uppercase tracking-[0.12em] text-beige-700">
                     {z.band}
                   </p>
                   <p className="mt-3.5 text-[15px] leading-relaxed text-bark-700/85">
@@ -94,8 +95,8 @@ export default function KilimanjaroPage() {
       </section>
 
       {/* Routes */}
-      <section className="grain relative overflow-hidden bg-forest-950 py-20 md:py-28">
-        <div className="pointer-events-none absolute left-1/2 top-0 size-[46rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(246,186,50,0.14),transparent_65%)]" />
+      <section className="grain relative overflow-hidden bg-olive-950 py-20 md:py-28">
+        <div className="pointer-events-none absolute left-1/2 top-0 size-[46rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(216,199,163,0.14),transparent_65%)]" />
 
         <div className="shell relative">
           <SectionHeading
@@ -105,7 +106,7 @@ export default function KilimanjaroPage() {
               <>
                 Choose your line
                 <br />
-                <span className="text-amber-brand">to the summit.</span>
+                <span className="text-beige-brand">to the summit.</span>
               </>
             }
             intro="Routes differ in scenery, gradient, traffic and where you sleep, but the single biggest factor in reaching Uhuru Peak is how many days you give your body to acclimatise. We will always push you towards the longer variant."
@@ -128,7 +129,7 @@ export default function KilimanjaroPage() {
             <div className="lg:col-span-7">
               <Reveal>
                 <p className="eyebrow text-bark-600">Every climb includes</p>
-                <h2 className="mt-4 text-3xl leading-tight text-forest-950 sm:text-4xl">
+                <h2 className="mt-4 text-3xl leading-tight text-olive-950 sm:text-4xl">
                   Everything from the night before to the gate at the end.
                 </h2>
               </Reveal>
@@ -140,7 +141,7 @@ export default function KilimanjaroPage() {
                       key={inc}
                       className="flex gap-3 text-[15px] leading-relaxed text-bark-700"
                     >
-                      <Check className="mt-0.5 size-4 shrink-0 text-forest-600" strokeWidth={3} />
+                      <Check className="mt-0.5 size-4 shrink-0 text-olive-600" strokeWidth={3} />
                       {inc}
                     </li>
                   ))}
@@ -148,8 +149,8 @@ export default function KilimanjaroPage() {
               </Reveal>
 
               <Reveal delay={0.14}>
-                <div className="mt-12 rounded-[26px] border border-amber-brand/30 bg-amber-brand/[0.08] p-7">
-                  <h3 className="flex items-center gap-2.5 font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-amber-800">
+                <div className="mt-12 rounded-[26px] border border-beige-brand/30 bg-beige-brand/[0.08] p-7">
+                  <h3 className="flex items-center gap-2.5 font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-beige-800">
                     <Info className="size-4" />
                     Good to know
                   </h3>
@@ -188,7 +189,7 @@ export default function KilimanjaroPage() {
                         key={p}
                         className="flex gap-3 text-[15px] leading-relaxed text-bark-700"
                       >
-                        <Check className="mt-0.5 size-4 shrink-0 text-amber-600" strokeWidth={3} />
+                        <Check className="mt-0.5 size-4 shrink-0 text-beige-600" strokeWidth={3} />
                         {p}
                       </li>
                     ))}
@@ -211,7 +212,7 @@ export default function KilimanjaroPage() {
           <>
             Pick a route.
             <br />
-            <span className="text-amber-brand">We&apos;ll get you up it.</span>
+            <span className="text-beige-brand">We&apos;ll get you up it.</span>
           </>
         }
         intro="Tell us your dates, your fitness and how many days you can give the mountain. We'll recommend the route with the best chance of putting you on Uhuru Peak."

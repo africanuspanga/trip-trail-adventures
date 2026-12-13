@@ -9,8 +9,10 @@ export type BookingState = {
   reference?: string;
 };
 
+// Trimmed and capped, so one oversized field can't bloat the enquiry email.
+const MAX_FIELD = 2000;
 const required = (v: FormDataEntryValue | null) =>
-  typeof v === "string" && v.trim().length > 0 ? v.trim() : "";
+  typeof v === "string" ? v.trim().slice(0, MAX_FIELD) : "";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
@@ -20,7 +22,7 @@ export async function submitBooking(
 ): Promise<BookingState> {
   // Honeypot: bots fill hidden fields, humans don't.
   if (required(formData.get("company"))) {
-    return { status: "success", reference: "GM-000000" };
+    return { status: "success", reference: "TT-000000" };
   }
 
   const data = {
@@ -37,7 +39,9 @@ export async function submitBooking(
     children: required(formData.get("children")),
     accommodation: required(formData.get("accommodation")),
     budgetLevel: required(formData.get("budgetLevel")),
-    addOns: formData.getAll("addOns").filter((v) => typeof v === "string") as string[],
+    addOns: (formData.getAll("addOns").filter((v) => typeof v === "string") as string[])
+      .slice(0, 12)
+      .map((v) => v.slice(0, 80)),
     message: required(formData.get("message")),
   };
 
@@ -58,7 +62,7 @@ export async function submitBooking(
     };
   }
 
-  const reference = `GM-${Date.now().toString(36).toUpperCase().slice(-6)}`;
+  const reference = `TT-${Date.now().toString(36).toUpperCase().slice(-6)}`;
 
   const lines = [
     `New booking enquiry: ${reference}`,
@@ -95,7 +99,7 @@ export async function submitBooking(
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          from: process.env.BOOKING_FROM_EMAIL ?? "bookings@greenmile.net",
+          from: process.env.BOOKING_FROM_EMAIL ?? "bookings@triptrailadventure.com",
           to: [process.env.BOOKING_TO_EMAIL ?? site.email],
           reply_to: data.email,
           subject: `${reference} · ${data.tourType} enquiry from ${data.firstName} ${data.lastName}`,

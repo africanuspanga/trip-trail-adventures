@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
+import { site } from "@/lib/site";
 
 export function PageHero({
   eyebrow,
@@ -23,7 +24,7 @@ export function PageHero({
 }) {
   return (
     <section
-      className={`relative isolate flex items-end overflow-hidden bg-forest-950 ${
+      className={`relative isolate flex items-end overflow-hidden bg-olive-950 ${
         size === "tall"
           ? "min-h-[72svh] pt-36 md:min-h-[80svh] md:pt-40"
           : "min-h-[54svh] pt-32 md:min-h-[60svh] md:pt-36"
@@ -37,16 +38,37 @@ export function PageHero({
         sizes="100vw"
         className="-z-10 object-cover"
       />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-forest-950 via-forest-950/72 to-forest-950/55" />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-forest-950/80 to-transparent" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-olive-950 via-olive-950/72 to-olive-950/55" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-olive-950/80 to-transparent" />
       <div className="grain absolute inset-0 -z-10" />
 
       <div className="shell w-full pb-14 md:pb-20">
         {crumbs && (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "BreadcrumbList",
+                itemListElement: [{ label: "Home", href: "/" }, ...crumbs].map(
+                  (c, i) => ({
+                    "@type": "ListItem",
+                    position: i + 1,
+                    name: c.label,
+                    // The current page is the last crumb and has no href;
+                    // Google takes its URL from the page itself.
+                    ...(c.href ? { item: `${site.url}${c.href === "/" ? "" : c.href}` } : {}),
+                  }),
+                ),
+              }).replace(/</g, "\\u003c"),
+            }}
+          />
+        )}
+        {crumbs && (
           <nav aria-label="Breadcrumb" className="mb-6">
             <ol className="flex flex-wrap items-center gap-1.5 text-[13px] text-sand-100/60">
               <li>
-                <Link href="/" className="transition-colors hover:text-amber-brand">
+                <Link href="/" className="transition-colors hover:text-beige-brand">
                   Home
                 </Link>
               </li>
@@ -56,7 +78,7 @@ export function PageHero({
                   {c.href ? (
                     <Link
                       href={c.href}
-                      className="transition-colors hover:text-amber-brand"
+                      className="transition-colors hover:text-beige-brand"
                     >
                       {c.label}
                     </Link>
@@ -70,7 +92,7 @@ export function PageHero({
         )}
 
         <div className={align === "center" ? "mx-auto max-w-3xl text-center" : "max-w-3xl"}>
-          <p className={`eyebrow text-amber-brand ${align === "center" ? "justify-center" : ""}`}>
+          <p className={`eyebrow text-beige-brand ${align === "center" ? "justify-center" : ""}`}>
             {eyebrow}
           </p>
           <h1 className="mt-5 text-[2.6rem] leading-[1.03] text-sand-50 sm:text-5xl lg:text-6xl">

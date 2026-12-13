@@ -156,7 +156,7 @@ export const routes: KilimanjaroRoute[] = [
         trekkingTime: "16 hours",
         zone: "Arctic zone",
         altitudeGained: "1,300 m / 4,265 ft",
-        text: "Climbers are woken at about 11pm. After dressing in all their warm clothing they have a hot drink and set off at midnight. The first part of the ascent is on a rocky ridge, which then turns into scree; the surface is loose and can be hard going, and on its steepest sections the path zig-zags. It takes an average of seven hours to reach Stella Point on the crater rim at 5,750 metres. On a fine morning the views of the sun rising from behind Mawenzi are spectacular. From Stella Point the path goes around the crater rim for a further hour to the summit at Uhuru Peak, 5,895 metres. The descent back to Barafu Camp can take a further three or four hours. After a rest and a meal the descent continues to Mweka Camp at 3,100 metres, a further trek of around four hours. If climbers are very tired, or if it is late, camp can be made at Millennium Camp at 3,800 metres. This simply increases the length of the following walking day by around an hour.",
+        text: "Climbers are woken at about 11pm. After dressing in all their warm clothing they have a hot drink and set off at midnight. The first part of the ascent is on a rocky ridge, which then turns into scree; the surface is loose and can be hard going, and on its steepest sections the path zig-zags. It takes an average of seven hours to reach Stella Point on the crater rim at 5,750 metres. On a fine morning you watch the sun rise from behind Mawenzi. From Stella Point the path goes around the crater rim for a further hour to the summit at Uhuru Peak, 5,895 metres. The descent back to Barafu Camp can take a further three or four hours. After a rest and a meal the descent continues to Mweka Camp at 3,100 metres, a further trek of around four hours. If climbers are very tired, or if it is late, camp can be made at Millennium Camp at 3,800 metres. This simply increases the length of the following walking day by around an hour.",
       },
       {
         day: "Day 7/8",
@@ -256,7 +256,7 @@ export const routes: KilimanjaroRoute[] = [
         trekkingTime: "16 hours",
         zone: "Arctic zone",
         altitudeGained: "1,300 m / 4,265 ft",
-        text: "Climbers are woken at about 11pm. After dressing in all their warm clothing they have a hot drink and set off at midnight. The first part of the ascent is on a rocky ridge, which then turns into scree; the surface is loose and can be hard going, and on its steepest sections the path zig-zags. It takes an average of seven hours to reach Stella Point on the crater rim at 5,750 metres. On a fine morning the views of the sun rising from behind Mawenzi are spectacular. From Stella Point the path goes around the crater rim for a further hour to the summit at Uhuru Peak, 5,895 metres. The descent back to Barafu Camp can take a further three or four hours. After a rest and a meal the descent continues to Mweka Camp at 3,100 metres, a further trek of around four hours. If climbers are very tired, or if it is late, camp can be made at Millennium Camp at 3,800 metres. This simply increases the length of the following walking day by around an hour.",
+        text: "Climbers are woken at about 11pm. After dressing in all their warm clothing they have a hot drink and set off at midnight. The first part of the ascent is on a rocky ridge, which then turns into scree; the surface is loose and can be hard going, and on its steepest sections the path zig-zags. It takes an average of seven hours to reach Stella Point on the crater rim at 5,750 metres. On a fine morning you watch the sun rise from behind Mawenzi. From Stella Point the path goes around the crater rim for a further hour to the summit at Uhuru Peak, 5,895 metres. The descent back to Barafu Camp can take a further three or four hours. After a rest and a meal the descent continues to Mweka Camp at 3,100 metres, a further trek of around four hours. If climbers are very tired, or if it is late, camp can be made at Millennium Camp at 3,800 metres. This simply increases the length of the following walking day by around an hour.",
       },
       {
         day: "Day 6/7",
@@ -305,7 +305,7 @@ export const routes: KilimanjaroRoute[] = [
         trekkingTime: "4 hours",
         zone: "Rainforest",
         altitudeGained: "1,000 m / 3,280 ft",
-        text: "Climbers are taken to Marangu Gate, six kilometres from the hotel. The gate is at an altitude of about 1,600 metres at the entrance to the rainforest. The trail climbs through lush forest to Mandara Hut at 2,700 metres, around four hours at a gentle pace. Mandara Hut is close to the edge of the forest and within a short walk of Maundi Crater, a small parasitic volcanic cone just above the forest. Climbers often visit Maundi in the afternoon after arriving. In clear weather the views of Mawenzi, the lower of Kilimanjaro's two main peaks, are breathtaking.",
+        text: "Climbers are taken to Marangu Gate, six kilometres from the hotel. The gate is at an altitude of about 1,600 metres at the entrance to the rainforest. The trail climbs through lush forest to Mandara Hut at 2,700 metres, around four hours at a gentle pace. Mandara Hut is close to the edge of the forest and within a short walk of Maundi Crater, a small parasitic volcanic cone just above the forest. Climbers often visit Maundi in the afternoon after arriving. In clear weather the views of Mawenzi, the lower of Kilimanjaro's two main peaks, are some of the best on the climb.",
       },
       {
         day: "Day 2",
@@ -313,7 +313,7 @@ export const routes: KilimanjaroRoute[] = [
         trekkingTime: "7 hours",
         zone: "Alpine moorland",
         altitudeGained: "1,000 m / 3,280 ft",
-        text: "The first half hour or so continues through the rainforest, after which the trail emerges into alpine moorland for the roughly seven hour walk to Horombo at 3,700 metres. On a clear day there are splendid views of both Kibo and Mawenzi and of the plains stretching away below the mountain. The vegetation is spectacular, with different types of heather, everlasting flowers, red-hot pokers, protea, lobelia and giant groundsel.",
+        text: "The first half hour or so continues through the rainforest, after which the trail emerges into alpine moorland for the roughly seven hour walk to Horombo at 3,700 metres. On a clear day there are splendid views of both Kibo and Mawenzi and of the plains stretching away below the mountain. The vegetation changes fast here: heather, everlasting flowers, red-hot pokers, protea, lobelia and giant groundsel.",
         note: "The optional 6-day climb is achieved by spending an extra day at Horombo Hut.",
       },
       {
@@ -338,7 +338,7 @@ export const routes: KilimanjaroRoute[] = [
         trekkingTime: "15 hours",
         zone: "Arctic zone",
         altitudeGained: "1,200 m / 3,940 ft",
-        text: "Climbers are woken at about 11pm. After dressing in all their warm clothing they have a hot drink and set off at midnight. The first part of the ascent to the Hans Meyer cave is quite indirect, going around large rock outcrops, and is not as steep as the latter part; the surface is loose and can be hard going. After the cave the scree slope becomes extremely steep and you climb in a zig-zag fashion. It takes an average of six hours to reach Gillman's Point on the crater rim at 5,700 metres. On a fine morning the views of the sun rising from behind Mawenzi are spectacular. From Gillman's Point the path goes around the crater rim for a further one and a half to two hours to the summit at Uhuru Peak, 5,895 metres. The descent back to Kibo Hut can take a further three or four hours. After a rest and a meal the descent continues to Horombo Hut via the lower route, a further trek of around three hours.",
+        text: "Climbers are woken at about 11pm. After dressing in all their warm clothing they have a hot drink and set off at midnight. The first part of the ascent to the Hans Meyer cave is quite indirect, going around large rock outcrops, and is not as steep as the latter part; the surface is loose and can be hard going. After the cave the scree slope becomes extremely steep and you climb in a zig-zag fashion. It takes an average of six hours to reach Gillman's Point on the crater rim at 5,700 metres. On a fine morning you watch the sun rise from behind Mawenzi. From Gillman's Point the path goes around the crater rim for a further one and a half to two hours to the summit at Uhuru Peak, 5,895 metres. The descent back to Kibo Hut can take a further three or four hours. After a rest and a meal the descent continues to Horombo Hut via the lower route, a further trek of around three hours.",
       },
       {
         day: "Day 5/6",
@@ -420,7 +420,7 @@ export const routes: KilimanjaroRoute[] = [
         trekkingTime: "15 hours",
         zone: "Arctic zone",
         altitudeGained: "1,000 m / 3,280 ft",
-        text: "Climbers are woken at about 11pm. After dressing in all their warm clothing they have a hot drink and set off at midnight. The first part of the ascent to the Hans Meyer cave is quite indirect, going around large rock outcrops, and is not as steep as the latter part; the surface is loose and can be hard going. After the cave the scree slope becomes extremely steep and you climb in a zig-zag fashion. It takes an average of six hours to reach Gillman's Point on the crater rim at 5,700 metres. On a fine morning the views of the sun rising from behind Mawenzi are spectacular. From Gillman's Point the path goes around the crater rim for a further one and a half to two hours to the summit at Uhuru Peak, 5,895 metres. The descent back to Kibo Hut can take a further three or four hours. After a rest and a meal the descent continues to Horombo Hut via the lower route, a further trek of around three hours.",
+        text: "Climbers are woken at about 11pm. After dressing in all their warm clothing they have a hot drink and set off at midnight. The first part of the ascent to the Hans Meyer cave is quite indirect, going around large rock outcrops, and is not as steep as the latter part; the surface is loose and can be hard going. After the cave the scree slope becomes extremely steep and you climb in a zig-zag fashion. It takes an average of six hours to reach Gillman's Point on the crater rim at 5,700 metres. On a fine morning you watch the sun rise from behind Mawenzi. From Gillman's Point the path goes around the crater rim for a further one and a half to two hours to the summit at Uhuru Peak, 5,895 metres. The descent back to Kibo Hut can take a further three or four hours. After a rest and a meal the descent continues to Horombo Hut via the lower route, a further trek of around three hours.",
       },
       {
         day: "Day 6/7",
@@ -442,7 +442,7 @@ export const routes: KilimanjaroRoute[] = [
     difficulty: "Demanding",
     successProfile: "Lower, as the short schedule leaves little acclimatisation margin",
     summary:
-      "The shortest camping ascent on Kilimanjaro, and the only one the park authorities permit. It goes directly via Third Cave rather than detouring to Mawenzi Tarn. Demanding, because there is very little time to acclimatise.",
+      "The shortest camping ascent on Kilimanjaro, and the only one the park authorities permit. It goes straight up via Third Cave and skips Mawenzi Tarn. Demanding, because there is very little time to acclimatise.",
     image: "/images/kilimanjaro-day-hike.jpg",
     gallery: [
       "/images/kilimanjaro-day-hike.jpg",
@@ -491,7 +491,7 @@ export const routes: KilimanjaroRoute[] = [
         trekkingTime: "15 hours",
         zone: "Arctic zone",
         altitudeGained: "1,000 m / 3,280 ft",
-        text: "Climbers are woken at about 11pm. After dressing in all their warm clothing they have a hot drink and set off at midnight. The first part of the ascent to the Hans Meyer cave is quite indirect, going around large rock outcrops, and is not as steep as the latter part; the surface is loose and can be hard going. After the cave the scree slope becomes extremely steep and you climb in a zig-zag fashion. It takes an average of six hours to reach Gillman's Point on the crater rim at 5,700 metres. On a fine morning the views of the sun rising from behind Mawenzi are spectacular. From Gillman's Point the path goes around the crater rim for a further one and a half to two hours to the summit at Uhuru Peak, 5,895 metres. The descent back to Kibo Hut can take a further three or four hours. After a rest and a meal the descent continues to Horombo Hut via the lower route, a further trek of around three hours.",
+        text: "Climbers are woken at about 11pm. After dressing in all their warm clothing they have a hot drink and set off at midnight. The first part of the ascent to the Hans Meyer cave is quite indirect, going around large rock outcrops, and is not as steep as the latter part; the surface is loose and can be hard going. After the cave the scree slope becomes extremely steep and you climb in a zig-zag fashion. It takes an average of six hours to reach Gillman's Point on the crater rim at 5,700 metres. On a fine morning you watch the sun rise from behind Mawenzi. From Gillman's Point the path goes around the crater rim for a further one and a half to two hours to the summit at Uhuru Peak, 5,895 metres. The descent back to Kibo Hut can take a further three or four hours. After a rest and a meal the descent continues to Horombo Hut via the lower route, a further trek of around three hours.",
       },
       {
         day: "Day 5/6",
@@ -513,7 +513,7 @@ export const routes: KilimanjaroRoute[] = [
     difficulty: "Very demanding",
     successProfile: "For experienced, well-acclimatised trekkers only",
     summary:
-      "The shortest and steepest way up Kilimanjaro. Spectacular, direct and very hard, a relentless ascent up a forested ridge into the Umbwe Valley. We recommend it only to strong, experienced mountain walkers.",
+      "The shortest and steepest way up Kilimanjaro. Direct and very hard, a relentless ascent up a forested ridge into the Umbwe Valley. We recommend it only to strong, experienced mountain walkers.",
     image: "/images/umbwe-route.jpg",
     gallery: [
       "/images/umbwe-route.jpg",
@@ -528,7 +528,7 @@ export const routes: KilimanjaroRoute[] = [
     ],
     highlights: [
       "The steepest and most direct ascent on the mountain",
-      "Stunning views down the Umbwe Valley, the largest on Kibo's flanks",
+      "Long views down the Umbwe Valley, the largest on Kibo's flanks",
       "Almost no other trekkers on the first two days",
       "Joins the South Circuit for the summit push",
     ],
@@ -547,7 +547,7 @@ export const routes: KilimanjaroRoute[] = [
         trekkingTime: "7 hours",
         zone: "Alpine moorland",
         altitudeGained: "1,300 m / 4,265 ft",
-        text: "The trail ascends steeply up the side of the Umbwe Valley. When it emerges from the forest there are stunning views both of the peak of Kibo and down into the depths of the Umbwe Valley, the largest valley on the slopes of Kibo. The path continues up the western flank of the valley to Barranco Camp at 3,950 metres. This is a steep and tiring day, and can take six to seven hours.",
+        text: "The trail ascends steeply up the side of the Umbwe Valley. When it emerges from the forest there are views both of the peak of Kibo and down into the depths of the Umbwe Valley, the largest valley on the slopes of Kibo. The path continues up the western flank of the valley to Barranco Camp at 3,950 metres. This is a steep and tiring day, and can take six to seven hours.",
       },
       {
         day: "Day 3",
@@ -571,7 +571,7 @@ export const routes: KilimanjaroRoute[] = [
         trekkingTime: "16 hours",
         zone: "Arctic zone",
         altitudeGained: "1,300 m / 4,265 ft",
-        text: "Climbers are woken at about 11pm. After dressing in all their warm clothing they have a hot drink and set off at midnight. The first part of the ascent is on a rocky ridge, which then turns into scree; the surface is loose and can be hard going, and on its steepest sections the path zig-zags. It takes an average of seven hours to reach Stella Point on the crater rim at 5,750 metres. On a fine morning the views of the sun rising from behind Mawenzi are spectacular. From Stella Point the path goes around the crater rim for a further hour to the summit at Uhuru Peak, 5,895 metres. The descent back to Barafu Camp can take a further three or four hours. After a rest and a meal the descent continues to Mweka Camp at 3,100 metres, a further trek of around four hours. If climbers are very tired, or if it is late, camp can be made at Millennium Camp at 3,800 metres. This simply increases the length of the following walking day by around an hour.",
+        text: "Climbers are woken at about 11pm. After dressing in all their warm clothing they have a hot drink and set off at midnight. The first part of the ascent is on a rocky ridge, which then turns into scree; the surface is loose and can be hard going, and on its steepest sections the path zig-zags. It takes an average of seven hours to reach Stella Point on the crater rim at 5,750 metres. On a fine morning you watch the sun rise from behind Mawenzi. From Stella Point the path goes around the crater rim for a further hour to the summit at Uhuru Peak, 5,895 metres. The descent back to Barafu Camp can take a further three or four hours. After a rest and a meal the descent continues to Mweka Camp at 3,100 metres, a further trek of around four hours. If climbers are very tired, or if it is late, camp can be made at Millennium Camp at 3,800 metres. This simply increases the length of the following walking day by around an hour.",
       },
       {
         day: "Day 6",

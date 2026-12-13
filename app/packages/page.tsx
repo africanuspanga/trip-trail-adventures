@@ -7,7 +7,8 @@ import { packagesByCircuit } from "@/lib/packages";
 import { CircuitTabs } from "./circuit-tabs";
 
 export const metadata: Metadata = {
-  title: "Safari Packages",
+  alternates: { canonical: "/packages" },
+  title: "Tanzania Safari Packages & Itineraries",
   description:
     "Twenty Northern and Southern Circuit safari itineraries across Tanzania, from a two-day escape to a fourteen-day western journey. Every trip tailored to your dates.",
 };
@@ -57,10 +58,10 @@ export default function PackagesPage() {
           <>
             Every itinerary here
             <br />
-            <span className="text-amber-brand">started as a custom one.</span>
+            <span className="text-beige-brand">started as a custom one.</span>
           </>
         }
-        intro="Send us your dates, your group and roughly what you want out of the trip. We'll come back with a route built for you, not a template with your name on it."
+        intro="Send us your dates, your group and roughly what you want out of the trip. We'll come back with a day-by-day route built around your dates."
         image="/images/wildlife-lions-pair.jpg"
       />
     </>
@@ -80,7 +81,7 @@ function PackageGrid({
     <div>
       <Reveal>
         <div className="max-w-2xl">
-          <h2 className="text-3xl leading-tight text-forest-950 sm:text-4xl">
+          <h2 className="text-3xl leading-tight text-olive-950 sm:text-4xl">
             {title}
           </h2>
           <p className="mt-4 text-[17px] leading-relaxed text-bark-700/85">{blurb}</p>

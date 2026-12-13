@@ -4,7 +4,6 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   Clock,
-  Instagram,
   Mail,
   MapPin,
   MessageCircle,
@@ -14,10 +13,12 @@ import { PageHero } from "@/components/page-hero";
 import { BookingForm } from "@/components/booking-form";
 import { Reveal } from "@/components/ui";
 import { site, whatsappLink } from "@/lib/site";
+import { SocialLinks } from "@/components/social-links";
 
 export const metadata: Metadata = {
-  title: "Contact",
-  description: `Get in touch with Green Mile Safari. Call or WhatsApp ${site.phone}, or email ${site.email}. We reply to every enquiry within 24 hours.`,
+  alternates: { canonical: "/contact" },
+  title: "Contact Us in Arusha, Tanzania",
+  description: `Call or WhatsApp Trip Trail Adventures in Arusha on ${site.phone}, or email ${site.email}. We reply to every enquiry within 24 hours.`,
 };
 
 const CHANNELS: {
@@ -51,11 +52,11 @@ const CHANNELS: {
     note: "Detailed enquiries and itineraries",
   },
   {
-    icon: Instagram,
-    label: "Instagram",
-    value: `@${site.instagram}`,
-    href: site.instagramUrl,
-    note: "Recent trips, wildlife and the crew",
+    icon: MapPin,
+    label: "Office",
+    value: site.base,
+    href: "https://www.google.com/maps/search/?api=1&query=Arusha%2C+Tanzania",
+    note: "Gateway to the Northern Circuit and Kilimanjaro",
     external: true,
   },
 ];
@@ -102,9 +103,9 @@ export default function ContactPage() {
                   {...(c.external
                     ? { target: "_blank", rel: "noopener noreferrer" }
                     : {})}
-                  className="group flex h-full flex-col rounded-[26px] border border-sand-300/70 bg-white p-7 transition-all duration-500 hover:-translate-y-1 hover:border-amber-brand/50 hover:shadow-[0_24px_50px_-24px_rgba(13,36,23,0.3)]"
+                  className="group flex h-full flex-col rounded-[26px] border border-sand-300/70 bg-white p-7 transition-all duration-500 hover:-translate-y-1 hover:border-beige-brand/50 hover:shadow-[0_24px_50px_-24px_rgba(42,48,23,0.3)]"
                 >
-                  <span className="grid size-12 place-items-center rounded-2xl bg-forest-900 text-amber-brand transition-colors group-hover:bg-amber-brand group-hover:text-forest-950">
+                  <span className="grid size-12 place-items-center rounded-2xl bg-olive-900 text-beige-brand transition-colors group-hover:bg-beige-brand group-hover:text-olive-950">
                     <c.icon className="size-5" />
                   </span>
                   <p className="mt-5 text-[11px] font-bold uppercase tracking-[0.2em] text-bark-500">
@@ -113,7 +114,7 @@ export default function ContactPage() {
                   {/* The booking address is far longer than the phone numbers,
                       so long values step down a size and wrap at the @. */}
                   <p
-                    className={`mt-2 break-words font-display leading-snug text-forest-950 ${
+                    className={`mt-2 break-words font-display leading-snug text-olive-950 ${
                       c.value.length > 20 ? "text-lg" : "text-2xl"
                     }`}
                   >
@@ -130,26 +131,31 @@ export default function ContactPage() {
           <Reveal delay={0.2}>
             <div className="mt-6 grid gap-5 sm:grid-cols-2">
               <div className="flex items-start gap-4 rounded-[24px] border border-sand-300/70 bg-white p-6">
-                <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-amber-brand/15 text-amber-700">
+                <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-beige-brand/15 text-beige-700">
                   <MapPin className="size-5" />
                 </span>
                 <div>
-                  <p className="font-sans text-[15px] font-bold text-forest-950">
+                  <p className="font-sans text-[15px] font-bold text-olive-950">
                     Where we operate from
                   </p>
                   <p className="mt-1 text-[15px] leading-relaxed text-bark-700/85">
-                    Arusha for the Northern Circuit and Kilimanjaro. Dar es Salaam
-                    and Kigoma for the Southern and Western Circuits.
+                    Based in Arusha, a short drive from Kilimanjaro, Tarangire and
+                    the Ngorongoro Crater. We run trips across the Northern, Southern
+                    and Western Circuits and on to Zanzibar.
                   </p>
+                  <SocialLinks
+                    className="mt-4"
+                    itemClassName="border-sand-300 text-olive-800"
+                  />
                 </div>
               </div>
 
               <div className="flex items-start gap-4 rounded-[24px] border border-sand-300/70 bg-white p-6">
-                <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-amber-brand/15 text-amber-700">
+                <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-beige-brand/15 text-beige-700">
                   <Clock className="size-5" />
                 </span>
                 <div>
-                  <p className="font-sans text-[15px] font-bold text-forest-950">
+                  <p className="font-sans text-[15px] font-bold text-olive-950">
                     Response time
                   </p>
                   <p className="mt-1 text-[15px] leading-relaxed text-bark-700/85">
@@ -170,7 +176,7 @@ export default function ContactPage() {
             <div className="lg:col-span-8">
               <Reveal>
                 <p className="eyebrow text-bark-600">Send an enquiry</p>
-                <h2 className="mt-4 text-3xl leading-tight text-forest-950 sm:text-4xl">
+                <h2 className="mt-4 text-3xl leading-tight text-olive-950 sm:text-4xl">
                   Or just fill this in and we&apos;ll come to you.
                 </h2>
                 <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-bark-700/85">
@@ -204,7 +210,7 @@ export default function ContactPage() {
                       sizes="(max-width: 1024px) 100vw, 33vw"
                       className="object-cover"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-forest-950 via-transparent to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-olive-950 via-transparent to-transparent" />
                     <div className="absolute inset-x-0 bottom-0 p-7">
                       <p className="font-display text-2xl leading-snug text-sand-50">
                         &ldquo;Just tell us what you want out of it. We&apos;ll
@@ -224,12 +230,12 @@ export default function ContactPage() {
                         ["Safari packages", "/packages"],
                         ["Kilimanjaro routes", "/kilimanjaro"],
                         ["All destinations", "/destinations"],
-                        ["About Green Mile", "/about"],
+                        ["About Trip Trail", "/about"],
                       ].map(([label, href]) => (
                         <li key={href}>
                           <Link
                             href={href}
-                            className="text-[15px] font-semibold text-forest-900 underline underline-offset-4 transition-colors hover:text-amber-700"
+                            className="text-[15px] font-semibold text-olive-900 underline underline-offset-4 transition-colors hover:text-beige-700"
                           >
                             {label} →
                           </Link>

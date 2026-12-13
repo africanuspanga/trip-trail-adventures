@@ -47,11 +47,11 @@ const BASE_EXCLUSIONS = [
 const TARANGIRE_GAME =
   "Encounter and explore a high concentration of elephants, rich wildlife and diverse savanna landscape with massive baobab trees and impressive birdlife.";
 const MANYARA_GAME =
-  "Explore large elephant herds, a high concentration of baboons and diverse habitats including a soda lake and woodlands, which support a variety of wildlife. The park also boasts a remarkable number of bird species including pink flamingos, drawn by the lake's alkaline water.";
+  "Explore large elephant herds, a high concentration of baboons and diverse habitats including a soda lake and woodlands, which support a variety of wildlife. The park also has more than 400 bird species, including pink flamingos, drawn by the lake's alkaline water.";
 const CRATER_GAME =
   "Explore a unique deep, volcanic crater, an unflooded and unbroken caldera roughly 19 kilometres across and around 300 square kilometres in area. Approximately 30,000 animals live on the crater floor, including the Big Five.";
 const CENTRAL_SERENGETI_GAME =
-  "Explore the most popular region in the reserve for its abundant wildlife, large numbers of big cats and quintessential Serengeti landscapes of acacia-studded savanna. Resident wildlife makes this part of the Serengeti a fantastic year-round destination.";
+  "Explore the most popular region in the reserve for its abundant wildlife, large numbers of big cats and open acacia savanna. Resident wildlife makes this part of the Serengeti a fantastic year-round destination.";
 const OLDUVAI =
   "A palaeoanthropological site within the Ngorongoro Conservation Area, famous for the fossil discoveries and stone tools that transformed our understanding of early human evolution.";
 const MAASAI_TOUR =
@@ -69,7 +69,7 @@ const WALKING_SAFARI =
 const ISIMILA =
   "One of Tanzania's most fascinating archaeological treasures. Guided by an expert, explore ancient sandstone pillars and rock formations dating back hundreds of thousands of years, offering a rare glimpse into early human history.";
 const SANJE =
-  "Hike the beautiful forest trails of the Udzungwa Mountains to the Sanje Waterfalls. Udzungwa is critical habitat for unique primates such as the Udzungwa red colobus and Sanje crested mangabey, and the park is renowned for spectacular mountain scenery, grasslands, rock, forest and dramatic waterfalls.";
+  "Hike the beautiful forest trails of the Udzungwa Mountains to the Sanje Waterfalls. Udzungwa is critical habitat for unique primates such as the Udzungwa red colobus and Sanje crested mangabey, and the park has mountain forest, grassland and waterfalls, including the 170 m Sanje Falls.";
 const GOMBE_TREK =
   "Guided hike to experience Jane Goodall's famous chimpanzee communities alongside other primates such as baboon and monkey.";
 const KATAVI_GAME =
@@ -284,7 +284,7 @@ export const packages: TourPackage[] = [
         day: "Day 3",
         title: "Full day in Southern Serengeti, then transfer to Central Serengeti",
         items: [
-          { label: "Full day game drive", text: "Depart for a full day game drive in this crucial part of the Serengeti, until sunset." },
+          { label: "Full day game drive", text: "Depart for a full day game drive in the Southern Serengeti, until sunset." },
           { label: "Depart to Central Serengeti", text: "Later, depart to Central Serengeti (approx. 2 hours' drive)." },
         ],
         accommodation: "Serengeti KatiKati Tented Camp",
@@ -364,7 +364,7 @@ export const packages: TourPackage[] = [
         title: "Depart to Northern Serengeti for the migration experience",
         items: [
           { label: "Depart to Northern Serengeti", text: "Depart to Northern Serengeti (approx. 3–4 hours) with an en-route game drive." },
-          { label: "Game drive", text: "Follow the spectacular migration of wildebeest and zebra crossing the Mara River towards the Maasai Mara." },
+          { label: "Game drive", text: "Follow the migration of wildebeest and zebra crossing the Mara River towards the Maasai Mara." },
         ],
         accommodation: "Mara KatiKati Tented Camp",
         meals: "Breakfast, lunch and dinner",
@@ -372,7 +372,7 @@ export const packages: TourPackage[] = [
       {
         day: "Day 5",
         title: "Follow the migration in Northern Serengeti",
-        items: [{ label: "Full day game drive", text: "Explore the Northern Serengeti while experiencing this remarkable migration event until sunset." }],
+        items: [{ label: "Full day game drive", text: "Explore the Northern Serengeti following the migration herds until sunset." }],
         accommodation: "Mara KatiKati Tented Camp",
         meals: "Breakfast, lunch and dinner",
       },
@@ -462,7 +462,7 @@ export const packages: TourPackage[] = [
         title: "Depart to Northern Serengeti for the migration experience",
         items: [
           { label: "Depart to Northern Serengeti", text: "Depart to Northern Serengeti (approx. 3–4 hours) with an en-route game drive." },
-          { label: "Game drive", text: "Follow the spectacular migration of wildebeest and zebra crossing the Mara River towards the Maasai Mara." },
+          { label: "Game drive", text: "Follow the migration of wildebeest and zebra crossing the Mara River towards the Maasai Mara." },
         ],
         accommodation: "Mara KatiKati Tented Camp",
         meals: "Breakfast, lunch and dinner",
@@ -470,14 +470,14 @@ export const packages: TourPackage[] = [
       {
         day: "Day 5",
         title: "Follow the migration in Northern Serengeti",
-        items: [{ label: "Full day game drive", text: "Explore the Northern Serengeti while experiencing this remarkable migration event until sunset." }],
+        items: [{ label: "Full day game drive", text: "Explore the Northern Serengeti following the migration herds until sunset." }],
         accommodation: "Mara KatiKati Tented Camp",
         meals: "Breakfast, lunch and dinner",
       },
       {
         day: "Day 6",
         title: "Another full day following the migration",
-        items: [{ label: "Full day game drive", text: "Depart for another full day game drive exploring the Northern Serengeti while experiencing this remarkable migration event until sunset." }],
+        items: [{ label: "Full day game drive", text: "Depart for another full day game drive exploring the Northern Serengeti following the migration herds until sunset." }],
         accommodation: "Mara KatiKati Tented Camp",
         meals: "Breakfast, lunch and dinner",
       },
@@ -608,7 +608,7 @@ export const packages: TourPackage[] = [
         day: "Day 2",
         title: "Full day game drive at Mikumi National Park",
         items: [
-          { label: "Full day game drive", text: "Embark on a full day game drive through Mikumi National Park. The park's expansive Mkata floodplain is renowned for its abundant wildlife and open vistas, making it ideal for game viewing and photography." },
+          { label: "Full day game drive", text: "Embark on a full day game drive through Mikumi National Park. The Mkata floodplain is open grassland, so game is easy to spot and photograph." },
         ],
         accommodation: "Camp Bastian",
         meals: "Breakfast, lunch and dinner",
@@ -837,7 +837,7 @@ export const packages: TourPackage[] = [
         day: "Day 2",
         title: "Full day game drive at Mikumi National Park",
         items: [
-          { label: "Full day game drive", text: "Embark on a full day game drive through Mikumi National Park. The park's expansive Mkata floodplain is renowned for its abundant wildlife and open vistas, making it ideal for game viewing and photography." },
+          { label: "Full day game drive", text: "Embark on a full day game drive through Mikumi National Park. The Mkata floodplain is open grassland, so game is easy to spot and photograph." },
         ],
         accommodation: "Camp Bastian",
         meals: "Breakfast, lunch and dinner",
@@ -1222,7 +1222,7 @@ export const packages: TourPackage[] = [
       {
         day: "Day 5",
         title: "Another full day game drive at Katavi",
-        items: [{ label: "Full day game drive", text: "Enjoy another full day game drive through the enormous and wildlife-rich Katavi National Park, through to its stunning sunset." }],
+        items: [{ label: "Full day game drive", text: "Enjoy another full day game drive through the enormous and wildlife-rich Katavi National Park, until sunset." }],
         accommodation: "Katavi TANAPA Cottages",
         meals: "Breakfast, lunch and dinner",
       },
@@ -1535,7 +1535,7 @@ export const packages: TourPackage[] = [
       {
         day: "Day 6",
         title: "Another full day game drive at Katavi",
-        items: [{ label: "Full day game drive", text: "Enjoy another full day game drive through the enormous and wildlife-rich Katavi National Park, through to its stunning sunset." }],
+        items: [{ label: "Full day game drive", text: "Enjoy another full day game drive through the enormous and wildlife-rich Katavi National Park, until sunset." }],
         accommodation: "Katavi Wildlife Camp",
         meals: "Breakfast, lunch and dinner",
       },

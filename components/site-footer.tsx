@@ -1,6 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Instagram, Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
+import { Logo } from "@/components/logo";
+import { SocialLinks } from "@/components/social-links";
 import { nav, paymentMethods, site, whatsappLink } from "@/lib/site";
 import { destinations } from "@/lib/destinations";
 import { routes } from "@/lib/kilimanjaro";
@@ -9,21 +11,15 @@ export function SiteFooter() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="grain relative overflow-hidden bg-forest-950 text-sand-100">
-      <div className="pointer-events-none absolute -left-40 -top-40 size-[34rem] rounded-full bg-[radial-gradient(circle,rgba(246,186,50,0.12),transparent_65%)]" />
-      <div className="pointer-events-none absolute -bottom-52 right-0 size-[38rem] rounded-full bg-[radial-gradient(circle,rgba(47,122,74,0.24),transparent_65%)]" />
+    <footer className="grain relative overflow-hidden bg-olive-950 text-sand-100">
+      <div className="pointer-events-none absolute -left-40 -top-40 size-[34rem] rounded-full bg-[radial-gradient(circle,rgba(216,199,163,0.12),transparent_65%)]" />
+      <div className="pointer-events-none absolute -bottom-52 right-0 size-[38rem] rounded-full bg-[radial-gradient(circle,rgba(110,122,64,0.24),transparent_65%)]" />
 
       <div className="shell relative py-16 md:py-20">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-8">
           {/* Brand */}
           <div className="lg:col-span-4">
-            <Image
-              src="/brand/logo.png"
-              alt={site.name}
-              width={180}
-              height={180}
-              className="h-20 w-auto"
-            />
+            <Logo size="lg" />
             <p className="mt-5 max-w-sm text-[15px] leading-relaxed text-sand-100/70">
               A Tanzanian company running Northern and Southern Circuit safaris,
               Kilimanjaro treks and Zanzibar escapes, with our own guides, our own
@@ -33,7 +29,7 @@ export function SiteFooter() {
             <div className="mt-7 space-y-3 text-[15px]">
               <a
                 href={site.phoneHref}
-                className="flex items-center gap-3 text-sand-100/85 transition-colors hover:text-amber-brand"
+                className="flex items-center gap-3 text-sand-100/85 transition-colors hover:text-beige-brand"
               >
                 <span className="grid size-9 shrink-0 place-items-center rounded-full border border-white/15">
                   <Phone className="size-4" />
@@ -42,23 +38,12 @@ export function SiteFooter() {
               </a>
               <a
                 href={`mailto:${site.email}`}
-                className="flex items-center gap-3 text-sand-100/85 transition-colors hover:text-amber-brand"
+                className="flex items-center gap-3 text-sand-100/85 transition-colors hover:text-beige-brand"
               >
                 <span className="grid size-9 shrink-0 place-items-center rounded-full border border-white/15">
                   <Mail className="size-4" />
                 </span>
                 {site.email}
-              </a>
-              <a
-                href={site.instagramUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-3 text-sand-100/85 transition-colors hover:text-amber-brand"
-              >
-                <span className="grid size-9 shrink-0 place-items-center rounded-full border border-white/15">
-                  <Instagram className="size-4" />
-                </span>
-                @{site.instagram}
               </a>
               <p className="flex items-center gap-3 text-sand-100/85">
                 <span className="grid size-9 shrink-0 place-items-center rounded-full border border-white/15">
@@ -67,6 +52,11 @@ export function SiteFooter() {
                 {site.base}
               </p>
             </div>
+
+            <SocialLinks
+              className="mt-7"
+              itemClassName="border-white/15 text-sand-100/80"
+            />
           </div>
 
           {/* Link columns */}
@@ -104,9 +94,9 @@ export function SiteFooter() {
         <div className="mt-14 rounded-3xl border border-white/10 bg-white/[0.03] p-6 md:mt-16 md:p-8">
           <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
             <div>
-              <p className="eyebrow text-amber-brand">We accept</p>
+              <p className="eyebrow text-beige-brand">We accept</p>
               <p className="mt-2 text-sm text-sand-100/65">
-                Secure card, PayPal and mobile money payments.
+                Pay by card, through Pesapal, or with M‑Pesa, Airtel Money or Mixx.
               </p>
             </div>
             <ul className="flex flex-wrap items-center gap-2.5">
@@ -138,14 +128,17 @@ export function SiteFooter() {
               href={whatsappLink()}
               target="_blank"
               rel="noopener noreferrer"
-              className="transition-colors hover:text-amber-brand"
+              className="transition-colors hover:text-beige-brand"
             >
               WhatsApp
             </a>
-            <Link href="/contact" className="transition-colors hover:text-amber-brand">
+            <Link href="/contact" className="transition-colors hover:text-beige-brand">
               Contact
             </Link>
-            <span>Licensed tour operator · Arusha &amp; Dar es Salaam</span>
+            <Link href="/privacy" className="transition-colors hover:text-beige-brand">
+              Privacy
+            </Link>
+            <span>Licensed tour operator · Arusha, Tanzania</span>
           </div>
         </div>
       </div>
@@ -162,7 +155,7 @@ function FooterCol({
 }) {
   return (
     <div>
-      <h3 className="font-sans text-[11px] font-bold uppercase tracking-[0.22em] text-amber-brand">
+      <h3 className="font-sans text-[11px] font-bold uppercase tracking-[0.22em] text-beige-brand">
         {title}
       </h3>
       <ul className="mt-5 space-y-2.5">{children}</ul>
@@ -175,7 +168,7 @@ function FooterLink({ href, children }: { href: string; children: React.ReactNod
     <li>
       <Link
         href={href}
-        className="text-[15px] text-sand-100/70 transition-colors hover:text-amber-brand"
+        className="text-[15px] text-sand-100/70 transition-colors hover:text-beige-brand"
       >
         {children}
       </Link>

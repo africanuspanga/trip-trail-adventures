@@ -15,9 +15,10 @@ import { CtaSection } from "@/components/cta-section";
 import { Reveal, SectionHeading } from "@/components/ui";
 
 export const metadata: Metadata = {
-  title: "About Us",
+  alternates: { canonical: "/about" },
+  title: "About Us: Arusha Safari & Kilimanjaro Operator",
   description:
-    "Green Mile Safari is a Tanzanian tour operator running Northern and Southern Circuit safaris, Kilimanjaro treks and Zanzibar escapes with our own guides and our own vehicles.",
+    "Trip Trail Adventures is a licensed Arusha tour operator. Private Tanzania safaris, Kilimanjaro climbs and Zanzibar trips with our own guides and vehicles.",
 };
 
 const VALUES = [
@@ -64,7 +65,7 @@ export default function AboutPage() {
   return (
     <>
       <PageHero
-        eyebrow="About Green Mile"
+        eyebrow="About Trip Trail"
         title={
           <>
             A Tanzanian company,
@@ -86,7 +87,7 @@ export default function AboutPage() {
                 <p className="eyebrow text-bark-600">Who we are</p>
               </Reveal>
               <Reveal delay={0.06}>
-                <h2 className="mt-4 text-3xl leading-[1.08] text-forest-950 sm:text-4xl lg:text-[2.9rem]">
+                <h2 className="mt-4 text-3xl leading-[1.08] text-olive-950 sm:text-4xl lg:text-[2.9rem]">
                   Two circuits, one mountain, and a country most operators only
                   show you half of.
                 </h2>
@@ -103,12 +104,11 @@ export default function AboutPage() {
                     still move a thousand at a time.
                   </p>
                   <p>
-                    Green Mile Safari works across all of it. We operate out of
-                    Arusha for the Northern Circuit and Kilimanjaro, and out of Dar
-                    es Salaam and Kigoma for the Southern and Western Circuits. That
-                    dual base is unusual, and it is deliberate: it lets us build
-                    trips that cross the country rather than circling one corner of
-                    it.
+                    Trip Trail Adventures works across all of it. We&apos;re based
+                    in Arusha, the gateway to Kilimanjaro and the Northern Circuit,
+                    and we build trips that cross the country rather than circling
+                    one corner of it, from the Serengeti to Ruaha, Nyerere and the
+                    Zanzibar coast.
                   </p>
                   <p>
                     Everything we sell is private and tailor-made. There are no
@@ -124,7 +124,7 @@ export default function AboutPage() {
                 <dl className="mt-12 grid grid-cols-2 gap-8 border-t border-sand-300 pt-9 sm:grid-cols-4">
                   {NUMBERS.map((n) => (
                     <div key={n.label}>
-                      <dt className="font-display text-4xl leading-none text-amber-600">
+                      <dt className="font-display text-4xl leading-none text-beige-600">
                         {n.value}
                       </dt>
                       <dd className="mt-2.5 text-[13px] font-semibold leading-snug text-bark-600">
@@ -171,11 +171,11 @@ export default function AboutPage() {
 
               <Reveal delay={0.16}>
                 <div className="mt-6 flex items-start gap-4 rounded-[24px] border border-sand-300/70 bg-white p-6">
-                  <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-forest-900 text-amber-brand">
+                  <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-olive-900 text-beige-brand">
                     <ShieldCheck className="size-5" />
                   </span>
                   <p className="text-[15px] leading-relaxed text-bark-700">
-                    <span className="font-bold text-forest-950">
+                    <span className="font-bold text-olive-950">
                       Licensed and registered.
                     </span>{" "}
                     We are a licensed Tanzanian tour operator working under TANAPA
@@ -191,8 +191,8 @@ export default function AboutPage() {
       </section>
 
       {/* Values */}
-      <section className="grain relative overflow-hidden bg-forest-950 py-20 md:py-28">
-        <div className="pointer-events-none absolute -right-40 top-0 size-[40rem] rounded-full bg-[radial-gradient(circle,rgba(246,186,50,0.13),transparent_65%)]" />
+      <section className="grain relative overflow-hidden bg-olive-950 py-20 md:py-28">
+        <div className="pointer-events-none absolute -right-40 top-0 size-[40rem] rounded-full bg-[radial-gradient(circle,rgba(216,199,163,0.13),transparent_65%)]" />
 
         <div className="shell relative">
           <SectionHeading
@@ -203,7 +203,7 @@ export default function AboutPage() {
               <>
                 Six things we don&apos;t
                 <br />
-                <span className="text-amber-brand">compromise on.</span>
+                <span className="text-beige-brand">compromise on.</span>
               </>
             }
           />
@@ -211,8 +211,8 @@ export default function AboutPage() {
           <ul className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {VALUES.map((v, i) => (
               <Reveal key={v.title} as="li" delay={(i % 3) * 0.08}>
-                <div className="h-full rounded-[26px] border border-white/10 bg-white/[0.04] p-7 transition-colors duration-500 hover:border-amber-brand/30 hover:bg-white/[0.07]">
-                  <span className="grid size-12 place-items-center rounded-2xl bg-amber-brand text-forest-950">
+                <div className="h-full rounded-[26px] border border-white/10 bg-white/[0.04] p-7 transition-colors duration-500 hover:border-beige-brand/30 hover:bg-white/[0.07]">
+                  <span className="grid size-12 place-items-center rounded-2xl bg-beige-brand text-olive-950">
                     <v.icon className="size-5" />
                   </span>
                   <h3 className="mt-5 text-xl text-sand-50">{v.title}</h3>
@@ -234,7 +234,7 @@ export default function AboutPage() {
           <>
             Start with a conversation,
             <br />
-            <span className="text-amber-brand">not a booking form.</span>
+            <span className="text-beige-brand">on WhatsApp or email.</span>
           </>
         }
         intro="Send us a rough idea and we'll come back with a real itinerary: dates, parks, lodges, driving times, the lot. If it isn't right, we'll change it until it is."
