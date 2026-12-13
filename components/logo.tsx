@@ -1,39 +1,32 @@
+import Image from "next/image";
+import { site } from "@/lib/site";
+
 /**
- * Interim text wordmark. It's set in the site's own UI face, so it costs no
- * image request and stays sharp at every size. Replace the inner markup with
- * the final logo SVG once it's approved.
+ * Trip Trail Adventures wordmark. Beige for dark backgrounds, green for light
+ * ones. Source files are 1000×176 transparent PNGs in public/brand.
  */
 export function Logo({
   tone = "light",
   size = "md",
   className = "",
+  priority = false,
 }: {
-  /** "light" = for dark backgrounds, "dark" = for light backgrounds. */
+  /** "light" = beige, for dark backgrounds. "dark" = green, for light ones. */
   tone?: "light" | "dark";
   size?: "sm" | "md" | "lg";
   className?: string;
+  priority?: boolean;
 }) {
-  const main = tone === "light" ? "text-sand-50" : "text-olive-700";
-  const sub = tone === "light" ? "text-beige-brand" : "text-beige-700";
-  const scale = {
-    sm: "text-[17px]",
-    md: "text-[19px] md:text-[22px]",
-    lg: "text-[26px]",
-  }[size];
-
+  const height = { sm: "h-7", md: "h-9 md:h-11", lg: "h-11" }[size];
   return (
-    <span
-      className={`inline-flex flex-col items-start font-sans leading-none ${scale} ${className}`}
-    >
-      <span className={`font-extrabold uppercase tracking-[0.16em] ${main}`}>
-        Trip&nbsp;Trail
-      </span>
-      {/* Tracking is tuned so ADVENTURES spans the same width as TRIP TRAIL. */}
-      <span
-        className={`mt-[0.4em] text-[0.46em] font-semibold uppercase tracking-[0.59em] ${sub}`}
-      >
-        Adventures
-      </span>
-    </span>
+    <Image
+      src={tone === "light" ? "/brand/logo-beige.png" : "/brand/logo-green.png"}
+      alt={site.name}
+      width={1000}
+      height={176}
+      priority={priority}
+      sizes="220px"
+      className={`w-auto ${height} ${className}`}
+    />
   );
 }

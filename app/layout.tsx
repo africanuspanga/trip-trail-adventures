@@ -63,7 +63,7 @@ const jsonLd = {
   "@id": `${site.url}/#organization`,
   name: site.name,
   url: site.url,
-  logo: `${site.url}/apple-icon`,
+  logo: `${site.url}/brand/logo-green.png`,
   image: `${site.url}/opengraph-image`,
   description: site.description,
   telephone: site.phoneE164,

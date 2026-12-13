@@ -39,7 +39,7 @@ lib/
   packages.ts                 Safari itineraries
   kilimanjaro.ts              Kilimanjaro routes
 public/
-  brand/                      WhatsApp icon
+  brand/                      Logo (beige and green) and WhatsApp icon
   images/                     Photography
   logos/partners|payments/    Recommended-by and payment logos
   video/                      hero.mp4, hero-mobile.mp4, hero-poster.jpg
@@ -96,10 +96,10 @@ ffmpeg -i hero-video-original.mp4 -vf "crop=1920:968:0:56,scale=1600:-2" \
 
 Display type is Fraunces, UI type is Manrope, both via `next/font`.
 
-The logo is currently a text wordmark (`components/logo.tsx`) until the final
-artwork is approved. The favicon (`app/icon.svg`), Apple touch icon
-(`app/apple-icon.tsx`) and default share image (`app/opengraph-image.tsx`) use
-the same colours.
+The logo lives in `public/brand/` as transparent PNGs: `logo-beige.png` for dark
+backgrounds and `logo-green.png` for light ones, rendered through
+`components/logo.tsx`. The TT favicon is `app/icon.png` and `app/apple-icon.png`;
+the default share image (`app/opengraph-image.tsx`) uses the beige logo.
 
 Social icons render unlinked until a profile URL is added to `socials` in
 `lib/site.ts`; adding one also lists it in the organisation JSON-LD.

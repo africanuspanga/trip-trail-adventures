@@ -63,7 +63,7 @@ export function SiteHeader() {
               aria-label={`${site.name} home`}
               className="flex shrink-0 items-center"
             >
-              <Logo />
+              <Logo priority />
             </Link>
 
             {/* Desktop nav */}
