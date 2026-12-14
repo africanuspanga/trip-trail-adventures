@@ -2,31 +2,41 @@ import Image from "next/image";
 import { site } from "@/lib/site";
 
 /**
- * Trip Trail Adventures wordmark. Beige for dark backgrounds, green for light
- * ones. Source files are 1000×176 transparent PNGs in public/brand.
+ * Trip Trail Adventures logo: green Africa/giraffe mark over the dark wordmark.
+ * It is drawn for light backgrounds, so it always sits on a cream badge, which
+ * keeps it readable on the dark header, drawer and footer. Source is an
+ * 800×605 transparent PNG in public/brand.
  */
 export function Logo({
-  tone = "light",
   size = "md",
+  compact = false,
   className = "",
   priority = false,
 }: {
-  /** "light" = beige, for dark backgrounds. "dark" = green, for light ones. */
-  tone?: "light" | "dark";
   size?: "sm" | "md" | "lg";
+  /** Smaller variant, used once the header turns solid on scroll. */
+  compact?: boolean;
   className?: string;
   priority?: boolean;
 }) {
-  const height = { sm: "h-7", md: "h-9 md:h-11", lg: "h-11" }[size];
+  const height = compact
+    ? "h-12 md:h-14"
+    : { sm: "h-14", md: "h-16 md:h-[84px]", lg: "h-24" }[size];
   return (
-    <Image
-      src={tone === "light" ? "/brand/logo-beige.png" : "/brand/logo-green.png"}
-      alt={site.name}
-      width={1000}
-      height={176}
-      priority={priority}
-      sizes="220px"
-      className={`w-auto ${height} ${className}`}
-    />
+    <span
+      className={`inline-flex bg-sand-50 shadow-lg shadow-black/25 transition-all duration-500 ${
+        compact ? "px-2.5 pb-2 pt-2.5" : "px-3 pb-3 pt-3.5"
+      } ${className}`}
+    >
+      <Image
+        src="/brand/logo-primary.png"
+        alt={site.name}
+        width={800}
+        height={605}
+        priority={priority}
+        sizes="160px"
+        className={`w-auto transition-all duration-500 ${height}`}
+      />
+    </span>
   );
 }

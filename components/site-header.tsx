@@ -61,9 +61,10 @@ export function SiteHeader() {
             <Link
               href="/"
               aria-label={`${site.name} home`}
-              className="flex shrink-0 items-center"
+              className="flex shrink-0 self-start"
             >
-              <Logo priority />
+              {/* Cream tab hanging from the top edge of the header */}
+              <Logo priority compact={solid} className="rounded-b-2xl" />
             </Link>
 
             {/* Desktop nav */}
@@ -139,7 +140,7 @@ export function SiteHeader() {
 
             <div className="relative flex h-dvh flex-col">
               <div className="shell flex h-24 items-center justify-between">
-                <Logo />
+                <Logo size="sm" className="rounded-2xl" />
                 <button
                   type="button"
                   onClick={() => setOpen(false)}

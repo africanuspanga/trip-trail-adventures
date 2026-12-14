@@ -96,10 +96,9 @@ ffmpeg -i hero-video-original.mp4 -vf "crop=1920:968:0:56,scale=1600:-2" \
 
 Display type is Fraunces, UI type is Manrope, both via `next/font`.
 
-The logo lives in `public/brand/` as transparent PNGs: `logo-beige.png` for dark
-backgrounds and `logo-green.png` for light ones, rendered through
-`components/logo.tsx`. The TT favicon is `app/icon.png` and `app/apple-icon.png`;
-the default share image (`app/opengraph-image.tsx`) uses the beige logo.
+The logo is `public/brand/logo-primary.png` (green mark, dark wordmark, transparent),
+rendered through `components/logo.tsx` on a cream badge so it reads on dark sections. The TT favicon is `app/icon.png` and `app/apple-icon.png`;
+the default share image (`app/opengraph-image.tsx`) shows the logo on cream.
 
 Social icons render unlinked until a profile URL is added to `socials` in
 `lib/site.ts`; adding one also lists it in the organisation JSON-LD.

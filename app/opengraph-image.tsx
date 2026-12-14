@@ -9,7 +9,7 @@ export const contentType = "image/png";
 
 // Default social share card for every page that doesn't set its own image.
 export default async function OpengraphImage() {
-  const logo = await readFile(join(process.cwd(), "public/brand/logo-beige.png"));
+  const logo = await readFile(join(process.cwd(), "public/brand/logo-primary.png"));
   const logoSrc = `data:image/png;base64,${logo.toString("base64")}`;
   return new ImageResponse(
     (
@@ -19,16 +19,16 @@ export default async function OpengraphImage() {
           height: "100%",
           display: "flex",
           flexDirection: "column",
+          alignItems: "center",
           justifyContent: "center",
-          padding: "0 96px",
-          background: "#4B5320",
-          color: "#F3ECDD",
+          background: "#FDFBF7",
+          color: "#2A3017",
         }}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={logoSrc} width={680} height={120} alt="" />
-        <div style={{ marginTop: 64, width: 120, height: 4, background: "#D8C7A3" }} />
-        <div style={{ marginTop: 32, fontSize: 34, color: "#F3ECDD" }}>
+        <img src={logoSrc} width={460} height={348} alt="" />
+        <div style={{ marginTop: 40, width: 120, height: 4, background: "#D8C7A3" }} />
+        <div style={{ marginTop: 28, fontSize: 32, color: "#4B5320" }}>
           {`${site.tagline} · ${site.base}`}
         </div>
       </div>
