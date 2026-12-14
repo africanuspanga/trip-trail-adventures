@@ -116,14 +116,17 @@ export function ArrowLink({
   return (
     <Link
       href={href}
-      className={`group inline-flex shrink-0 items-center gap-3 rounded-full border px-6 py-3 text-sm font-bold transition-colors ${
+      className={`group inline-flex shrink-0 items-center gap-2 py-2 text-[15px] font-medium underline decoration-1 underline-offset-[6px] transition-colors ${
         dark
-          ? "border-white/25 text-sand-50 hover:border-beige-brand hover:text-beige-brand"
-          : "border-olive-950/15 text-olive-950 hover:border-beige-brand hover:bg-beige-brand/10"
+          ? "text-sand-50 decoration-sand-50/30 hover:decoration-sand-50"
+          : "text-olive-950 decoration-olive-950/25 hover:decoration-olive-950"
       }`}
     >
       {children}
-      <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" />
+      <ArrowRight
+        className="size-4 transition-transform duration-200 group-hover:translate-x-0.5"
+        strokeWidth={1.75}
+      />
     </Link>
   );
 }
@@ -142,22 +145,23 @@ export function ButtonLink({
   className?: string;
 }) {
   const styles = {
-    primary:
-      "bg-beige-brand text-olive-950 shadow-lg shadow-beige-brand/25 hover:bg-beige-300 hover:shadow-xl hover:shadow-beige-brand/35",
-    solid:
-      "bg-olive-700 text-sand-50 shadow-lg shadow-olive-900/20 hover:bg-olive-800",
+    primary: "bg-beige-brand text-olive-950 hover:bg-beige-300",
+    solid: "bg-olive-700 text-sand-50 hover:bg-olive-800",
     outline:
-      "border border-white/30 text-white backdrop-blur-sm hover:border-beige-brand hover:bg-white/10",
+      "border border-sand-50/35 text-sand-50 hover:border-sand-50/60 hover:bg-white/10",
     dark: "bg-olive-900 text-sand-50 hover:bg-olive-800",
   }[variant];
 
   return (
     <Link
       href={href}
-      className={`group inline-flex items-center justify-center gap-2.5 rounded-full px-7 py-3.5 text-[15px] font-bold transition-all duration-300 hover:-translate-y-0.5 ${styles} ${className}`}
+      className={`group inline-flex h-12 items-center justify-center gap-2 rounded-xl px-6 text-[15px] font-medium transition-colors duration-200 ${styles} ${className}`}
     >
       {children}
-      <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" />
+      <ArrowRight
+        className="size-4 transition-transform duration-200 group-hover:translate-x-0.5"
+        strokeWidth={1.75}
+      />
     </Link>
   );
 }
@@ -171,13 +175,13 @@ export function Chip({
   tone?: "light" | "dark" | "beige";
 }) {
   const styles = {
-    light: "bg-sand-100 text-bark-700 border-sand-300",
-    dark: "bg-white/10 text-sand-100 border-white/15",
-    beige: "bg-beige-brand/15 text-beige-800 border-beige-brand/30",
+    light: "bg-olive-950/5 text-bark-700",
+    dark: "bg-white/10 text-sand-100",
+    beige: "bg-beige-brand/20 text-beige-800",
   }[tone];
   return (
     <span
-      className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-[11px] font-bold uppercase tracking-[0.1em] ${styles}`}
+      className={`inline-flex items-center gap-1.5 rounded-md px-2 py-1 text-[13px] ${styles}`}
     >
       {children}
     </span>

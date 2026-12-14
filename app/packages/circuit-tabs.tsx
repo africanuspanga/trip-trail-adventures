@@ -37,7 +37,7 @@ function Tabs({
         <div
           role="tablist"
           aria-label="Safari circuits"
-          className="inline-flex w-full max-w-xl gap-1.5 rounded-full border border-sand-300 bg-white p-1.5 sm:w-auto"
+          className="inline-flex w-full max-w-xl gap-1 rounded-xl border border-olive-950/10 bg-white p-1 sm:w-auto"
         >
           {tabs.map((t) => (
             <button
@@ -47,15 +47,15 @@ function Tabs({
               aria-selected={tab === t.id}
               aria-controls={`panel-${t.id}`}
               onClick={() => setTab(t.id)}
-              className={`relative flex-1 whitespace-nowrap rounded-full px-5 py-3 text-[13px] font-bold transition-colors sm:flex-none sm:px-8 sm:text-sm ${
+              className={`relative flex-1 whitespace-nowrap rounded-lg px-5 py-3 text-[13px] font-medium transition-colors sm:flex-none sm:px-8 sm:text-sm ${
                 tab === t.id ? "text-sand-50" : "text-bark-600 hover:text-olive-900"
               }`}
             >
               {tab === t.id && (
                 <motion.span
                   layoutId="circuit-tab"
-                  className="absolute inset-0 rounded-full bg-olive-700"
-                  transition={{ type: "spring", stiffness: 400, damping: 34 }}
+                  className="absolute inset-0 rounded-lg bg-olive-700"
+                  transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
                 />
               )}
               <span className="relative">

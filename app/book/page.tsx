@@ -70,7 +70,7 @@ export default function BookPage() {
             <aside className="lg:col-span-4">
               <div className="space-y-5 lg:sticky lg:top-28">
                 <Reveal delay={0.06}>
-                  <div className="rounded-[26px] bg-olive-950 p-7">
+                  <div className="rounded-2xl bg-olive-950 p-7">
                     <h2 className="text-2xl leading-snug text-sand-50">
                       Prefer to talk?
                     </h2>
@@ -84,14 +84,14 @@ export default function BookPage() {
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-6 inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-[#25D366] px-6 py-3.5 text-[15px] font-bold text-white transition-transform hover:-translate-y-0.5"
+                      className="mt-6 inline-flex w-full items-center justify-center gap-2.5 rounded-xl bg-[#25D366] px-6 py-3.5 text-[15px] font-medium text-white transition-colors hover:bg-[#1fb957]"
                     >
                       <MessageCircle className="size-4" />
                       {site.phone}
                     </a>
                     <a
                       href={`mailto:${site.email}`}
-                      className="mt-3 inline-flex w-full items-center justify-center rounded-full border border-white/25 px-6 py-3.5 text-[15px] font-bold text-sand-50 transition-colors hover:border-beige-brand hover:text-beige-brand"
+                      className="mt-3 inline-flex w-full items-center justify-center rounded-xl border border-white/25 px-6 py-3.5 text-[15px] font-medium text-sand-50 transition-colors hover:border-beige-brand hover:text-beige-brand"
                     >
                       {site.email}
                     </a>
@@ -99,14 +99,12 @@ export default function BookPage() {
                 </Reveal>
 
                 <Reveal delay={0.12}>
-                  <ul className="space-y-4 rounded-[26px] border border-sand-300/70 bg-white p-7">
+                  <ul className="space-y-4 rounded-2xl border border-sand-300/70 bg-white p-7">
                     {ASSURANCES.map((a) => (
                       <li key={a.title} className="flex gap-4">
-                        <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-beige-brand/15 text-beige-700">
-                          <a.icon className="size-4" />
-                        </span>
+                        <a.icon className="mt-0.5 size-5 shrink-0 text-bark-500" strokeWidth={1.5} />
                         <span>
-                          <span className="block font-sans text-[15px] font-bold text-olive-950">
+                          <span className="block font-sans text-[15px] font-medium text-olive-950">
                             {a.title}
                           </span>
                           <span className="mt-0.5 block text-[14px] leading-relaxed text-bark-700/80">
@@ -119,8 +117,8 @@ export default function BookPage() {
                 </Reveal>
 
                 <Reveal delay={0.18}>
-                  <div className="rounded-[26px] border border-sand-300/70 bg-white p-7">
-                    <h3 className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-bark-500">
+                  <div className="rounded-2xl border border-sand-300/70 bg-white p-7">
+                    <h3 className="font-sans text-[13px] font-medium text-bark-500">
                       Best months to travel
                     </h3>
                     <dl className="mt-5 space-y-3.5 text-[15px]">
@@ -133,7 +131,7 @@ export default function BookPage() {
                       ].map(([k, v]) => (
                         <div key={k} className="flex justify-between gap-4">
                           <dt className="text-bark-700">{k}</dt>
-                          <dd className="shrink-0 font-bold text-olive-900">{v}</dd>
+                          <dd className="shrink-0 font-medium text-olive-900">{v}</dd>
                         </div>
                       ))}
                     </dl>

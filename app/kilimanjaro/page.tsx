@@ -76,12 +76,9 @@ export default function KilimanjaroPage() {
           <ul className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {ZONES.map((z, i) => (
               <Reveal key={z.name} as="li" delay={i * 0.08}>
-                <div className="h-full rounded-[26px] border border-sand-300/70 bg-white p-7">
-                  <span className="grid size-12 place-items-center rounded-2xl bg-olive-900 text-beige-brand">
-                    <z.icon className="size-5" />
-                  </span>
-                  <h3 className="mt-5 text-xl text-olive-950">{z.name}</h3>
-                  <p className="mt-1 text-[13px] font-bold uppercase tracking-[0.12em] text-beige-700">
+                <div className="h-full rounded-2xl border border-olive-950/10 bg-white p-6">
+                  <h3 className="text-xl text-olive-950">{z.name}</h3>
+                  <p className="mt-1 text-[13px] tabular-nums text-beige-700">
                     {z.band}
                   </p>
                   <p className="mt-3.5 text-[15px] leading-relaxed text-bark-700/85">
@@ -95,8 +92,7 @@ export default function KilimanjaroPage() {
       </section>
 
       {/* Routes */}
-      <section className="grain relative overflow-hidden bg-olive-950 py-20 md:py-28">
-        <div className="pointer-events-none absolute left-1/2 top-0 size-[46rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(216,199,163,0.14),transparent_65%)]" />
+      <section className="relative overflow-hidden bg-olive-950 py-20 md:py-28">
 
         <div className="shell relative">
           <SectionHeading
@@ -149,8 +145,8 @@ export default function KilimanjaroPage() {
               </Reveal>
 
               <Reveal delay={0.14}>
-                <div className="mt-12 rounded-[26px] border border-beige-brand/30 bg-beige-brand/[0.08] p-7">
-                  <h3 className="flex items-center gap-2.5 font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-beige-800">
+                <div className="mt-12 rounded-2xl border border-beige-brand/30 bg-beige-brand/[0.08] p-7">
+                  <h3 className="flex items-center gap-2.5 font-sans text-[13px] font-medium text-beige-800">
                     <Info className="size-4" />
                     Good to know
                   </h3>
@@ -167,7 +163,7 @@ export default function KilimanjaroPage() {
 
             <aside className="lg:col-span-5">
               <Reveal delay={0.06}>
-                <div className="relative aspect-[4/5] overflow-hidden rounded-[28px]">
+                <div className="relative aspect-[4/5] overflow-hidden rounded-2xl">
                   <Image
                     src="/images/kilimanjaro-porters-sunrise.jpg"
                     alt="Porters silhouetted against a sunrise high on Kilimanjaro"
@@ -179,8 +175,8 @@ export default function KilimanjaroPage() {
               </Reveal>
 
               <Reveal delay={0.12}>
-                <div className="mt-5 rounded-[26px] border border-sand-300/70 bg-white p-7">
-                  <h3 className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-bark-500">
+                <div className="mt-5 rounded-2xl border border-sand-300/70 bg-white p-7">
+                  <h3 className="font-sans text-[13px] font-medium text-bark-500">
                     Packing essentials
                   </h3>
                   <ul className="mt-5 space-y-3">

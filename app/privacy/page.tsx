@@ -31,11 +31,11 @@ export default function PrivacyPage() {
               <p>
                 {site.name} is a tour operator based in {site.base}. If you have a
                 question about your data, email{" "}
-                <a className="font-semibold text-olive-800 underline underline-offset-4" href={`mailto:${site.email}`}>
+                <a className="font-medium text-olive-800 underline underline-offset-4" href={`mailto:${site.email}`}>
                   {site.email}
                 </a>{" "}
                 or call{" "}
-                <a className="font-semibold text-olive-800 underline underline-offset-4" href={site.phoneHref}>
+                <a className="font-medium text-olive-800 underline underline-offset-4" href={site.phoneHref}>
                   {site.phone}
                 </a>
                 .
@@ -85,7 +85,7 @@ export default function PrivacyPage() {
               <p>
                 You can ask us at any time for a copy of the details we hold about
                 you, to correct them, or to delete them. Email{" "}
-                <a className="font-semibold text-olive-800 underline underline-offset-4" href={`mailto:${site.email}`}>
+                <a className="font-medium text-olive-800 underline underline-offset-4" href={`mailto:${site.email}`}>
                   {site.email}
                 </a>{" "}
                 and we will reply within 30 days.
@@ -93,7 +93,7 @@ export default function PrivacyPage() {
             </Block>
 
             <p>
-              <Link href="/contact" className="font-semibold text-olive-800 underline underline-offset-4">
+              <Link href="/contact" className="font-medium text-olive-800 underline underline-offset-4">
                 Contact us
               </Link>
             </p>

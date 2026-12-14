@@ -11,15 +11,13 @@ export function SiteFooter() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="grain relative overflow-hidden bg-olive-950 text-sand-100">
-      <div className="pointer-events-none absolute -left-40 -top-40 size-[34rem] rounded-full bg-[radial-gradient(circle,rgba(216,199,163,0.12),transparent_65%)]" />
-      <div className="pointer-events-none absolute -bottom-52 right-0 size-[38rem] rounded-full bg-[radial-gradient(circle,rgba(110,122,64,0.24),transparent_65%)]" />
+    <footer className="relative overflow-hidden bg-olive-950 text-sand-100">
 
       <div className="shell relative py-16 md:py-20">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-8">
           {/* Brand */}
           <div className="lg:col-span-4">
-            <Logo tone="light" className="h-24" />
+            <Logo tone="light" layout="stacked" className="h-24" />
             <p className="mt-5 max-w-sm text-[15px] leading-relaxed text-sand-100/70">
               A Tanzanian company running Northern and Southern Circuit safaris,
               Kilimanjaro treks and Zanzibar escapes, with our own guides, our own
@@ -31,24 +29,18 @@ export function SiteFooter() {
                 href={site.phoneHref}
                 className="flex items-center gap-3 text-sand-100/85 transition-colors hover:text-beige-brand"
               >
-                <span className="grid size-9 shrink-0 place-items-center rounded-full border border-white/15">
-                  <Phone className="size-4" />
-                </span>
+                <Phone className="size-5 shrink-0 text-sand-100/50" strokeWidth={1.5} />
                 {site.phone}
               </a>
               <a
                 href={`mailto:${site.email}`}
                 className="flex items-center gap-3 text-sand-100/85 transition-colors hover:text-beige-brand"
               >
-                <span className="grid size-9 shrink-0 place-items-center rounded-full border border-white/15">
-                  <Mail className="size-4" />
-                </span>
+                <Mail className="size-5 shrink-0 text-sand-100/50" strokeWidth={1.5} />
                 {site.email}
               </a>
               <p className="flex items-center gap-3 text-sand-100/85">
-                <span className="grid size-9 shrink-0 place-items-center rounded-full border border-white/15">
-                  <MapPin className="size-4" />
-                </span>
+                <MapPin className="size-5 shrink-0 text-sand-100/50" strokeWidth={1.5} />
                 {site.base}
               </p>
             </div>
@@ -155,7 +147,7 @@ function FooterCol({
 }) {
   return (
     <div>
-      <h3 className="font-sans text-[11px] font-bold uppercase tracking-[0.22em] text-beige-brand">
+      <h3 className="font-sans text-[13px] font-medium text-beige-brand">
         {title}
       </h3>
       <ul className="mt-5 space-y-2.5">{children}</ul>

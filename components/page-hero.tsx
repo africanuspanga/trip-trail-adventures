@@ -40,7 +40,6 @@ export function PageHero({
       />
       <div className="absolute inset-0 -z-10 bg-gradient-to-t from-olive-950 via-olive-950/72 to-olive-950/55" />
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-olive-950/80 to-transparent" />
-      <div className="grain absolute inset-0 -z-10" />
 
       <div className="shell w-full pb-14 md:pb-20">
         {crumbs && (

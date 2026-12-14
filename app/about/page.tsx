@@ -127,7 +127,7 @@ export default function AboutPage() {
                       <dt className="font-display text-4xl leading-none text-beige-600">
                         {n.value}
                       </dt>
-                      <dd className="mt-2.5 text-[13px] font-semibold leading-snug text-bark-600">
+                      <dd className="mt-2.5 text-[13px] font-medium leading-snug text-bark-600">
                         {n.label}
                       </dd>
                     </div>
@@ -139,7 +139,7 @@ export default function AboutPage() {
             <div className="lg:col-span-6">
               <Reveal delay={0.08}>
                 <div className="grid grid-cols-2 gap-4">
-                  <div className="relative col-span-2 aspect-[16/10] overflow-hidden rounded-[28px]">
+                  <div className="relative col-span-2 aspect-[16/10] overflow-hidden rounded-2xl">
                     <Image
                       src="/images/wildlife-cheetahs-log.jpg"
                       alt="Three cheetahs on a fallen tree in the Serengeti"
@@ -148,7 +148,7 @@ export default function AboutPage() {
                       className="object-cover"
                     />
                   </div>
-                  <div className="relative aspect-square overflow-hidden rounded-[24px]">
+                  <div className="relative aspect-square overflow-hidden rounded-2xl">
                     <Image
                       src="/images/kilimanjaro-porters-sunrise.jpg"
                       alt="Porters on Kilimanjaro at sunrise"
@@ -157,7 +157,7 @@ export default function AboutPage() {
                       className="object-cover"
                     />
                   </div>
-                  <div className="relative aspect-square overflow-hidden rounded-[24px]">
+                  <div className="relative aspect-square overflow-hidden rounded-2xl">
                     <Image
                       src="/images/wildlife-leopard-tree.jpg"
                       alt="A leopard resting in an acacia tree"
@@ -170,12 +170,10 @@ export default function AboutPage() {
               </Reveal>
 
               <Reveal delay={0.16}>
-                <div className="mt-6 flex items-start gap-4 rounded-[24px] border border-sand-300/70 bg-white p-6">
-                  <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-olive-900 text-beige-brand">
-                    <ShieldCheck className="size-5" />
-                  </span>
+                <div className="mt-6 flex items-start gap-4 rounded-2xl border border-sand-300/70 bg-white p-6">
+                  <ShieldCheck className="mt-0.5 size-5 shrink-0 text-bark-500" strokeWidth={1.5} />
                   <p className="text-[15px] leading-relaxed text-bark-700">
-                    <span className="font-bold text-olive-950">
+                    <span className="font-medium text-olive-950">
                       Licensed and registered.
                     </span>{" "}
                     We are a licensed Tanzanian tour operator working under TANAPA
@@ -191,8 +189,7 @@ export default function AboutPage() {
       </section>
 
       {/* Values */}
-      <section className="grain relative overflow-hidden bg-olive-950 py-20 md:py-28">
-        <div className="pointer-events-none absolute -right-40 top-0 size-[40rem] rounded-full bg-[radial-gradient(circle,rgba(216,199,163,0.13),transparent_65%)]" />
+      <section className="relative overflow-hidden bg-olive-950 py-20 md:py-28">
 
         <div className="shell relative">
           <SectionHeading
@@ -208,14 +205,14 @@ export default function AboutPage() {
             }
           />
 
-          <ul className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-16 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
             {VALUES.map((v, i) => (
               <Reveal key={v.title} as="li" delay={(i % 3) * 0.08}>
-                <div className="h-full rounded-[26px] border border-white/10 bg-white/[0.04] p-7 transition-colors duration-500 hover:border-beige-brand/30 hover:bg-white/[0.07]">
-                  <span className="grid size-12 place-items-center rounded-2xl bg-beige-brand text-olive-950">
-                    <v.icon className="size-5" />
-                  </span>
-                  <h3 className="mt-5 text-xl text-sand-50">{v.title}</h3>
+                <div className="h-full border-t border-white/15 pt-6">
+                  <p className="text-[13px] tabular-nums text-beige-brand">
+                    {String(i + 1).padStart(2, "0")}
+                  </p>
+                  <h3 className="mt-3 text-xl text-sand-50">{v.title}</h3>
                   <p className="mt-3 text-[15px] leading-relaxed text-sand-100/70">
                     {v.text}
                   </p>

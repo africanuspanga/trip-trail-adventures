@@ -2,30 +2,51 @@ import Image from "next/image";
 import { site } from "@/lib/site";
 
 /**
- * Trip Trail Adventures logo: Africa/giraffe mark over the wordmark.
- * "dark" is the primary logo (green mark, dark text) for light backgrounds;
- * "light" is its beige twin for dark ones. Sources are 800×605 transparent
- * PNGs in public/brand.
+ * Trip Trail Adventures logo: the Africa/giraffe mark with the wordmark.
+ * "dark" (green mark, dark text) sits on light backgrounds, "light" is its
+ * beige twin for dark ones.
+ *
+ * "horizontal" puts the mark beside the wordmark (1059×240) and is what the
+ * header uses, so it reads at bar height without a backing tile. "stacked" is
+ * the original 800×605 lockup, kept for roomy places like the footer.
  */
+const SOURCES = {
+  horizontal: {
+    dark: "/brand/logo-horizontal.png",
+    light: "/brand/logo-horizontal-beige.png",
+    width: 1059,
+    height: 240,
+  },
+  stacked: {
+    dark: "/brand/logo-primary.png",
+    light: "/brand/logo-beige.png",
+    width: 800,
+    height: 605,
+  },
+} as const;
+
 export function Logo({
   tone = "dark",
-  className = "h-16",
+  layout = "horizontal",
+  className = "h-10",
   priority = false,
 }: {
   tone?: "dark" | "light";
+  layout?: "horizontal" | "stacked";
   /** Height classes; width follows the aspect ratio. */
   className?: string;
   priority?: boolean;
 }) {
+  const s = SOURCES[layout];
   return (
     <Image
-      src={tone === "dark" ? "/brand/logo-primary.png" : "/brand/logo-beige.png"}
+      src={s[tone]}
       alt={site.name}
-      width={800}
-      height={605}
+      width={s.width}
+      height={s.height}
       priority={priority}
-      sizes="160px"
-      className={`w-auto transition-all duration-500 ${className}`}
+      sizes={layout === "horizontal" ? "240px" : "160px"}
+      className={`w-auto ${className}`}
     />
   );
 }

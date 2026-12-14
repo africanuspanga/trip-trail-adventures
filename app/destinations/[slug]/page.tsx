@@ -76,7 +76,7 @@ export default async function DestinationPage({ params }: Params) {
           <dl className="grid grid-cols-2 divide-sand-300/70 sm:grid-cols-4 sm:divide-x">
             {destination.stats.map((s) => (
               <div key={s.label} className="px-1 py-7 sm:px-6">
-                <dt className="text-[10px] font-bold uppercase tracking-[0.18em] text-bark-500">
+                <dt className="text-[13px] font-medium text-bark-500">
                   {s.label}
                 </dt>
                 <dd className="mt-2 font-display text-2xl text-olive-950 md:text-3xl">
@@ -121,7 +121,7 @@ export default async function DestinationPage({ params }: Params) {
                         alt={`${destination.name}, image ${i + 1}`}
                         fill
                         sizes="(max-width: 768px) 100vw, 55vw"
-                        className="object-cover transition-transform duration-700 hover:scale-105"
+                        className="object-cover transition-transform duration-700 hover:scale-[1.03]"
                       />
                     </div>
                   ))}
@@ -133,8 +133,8 @@ export default async function DestinationPage({ params }: Params) {
             <aside className="lg:col-span-5 xl:col-span-4">
               <div className="lg:sticky lg:top-28 lg:space-y-5">
                 <Reveal>
-                  <div className="rounded-[26px] border border-sand-300/70 bg-white p-7">
-                    <h3 className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-bark-500">
+                  <div className="rounded-2xl border border-sand-300/70 bg-white p-7">
+                    <h3 className="font-sans text-[13px] font-medium text-bark-500">
                       Highlights
                     </h3>
                     <ul className="mt-5 space-y-3.5">
@@ -160,7 +160,7 @@ export default async function DestinationPage({ params }: Params) {
                 </Reveal>
 
                 <Reveal delay={0.12}>
-                  <div className="mt-5 rounded-[26px] bg-olive-950 p-7 lg:mt-0">
+                  <div className="mt-5 rounded-2xl bg-olive-950 p-7 lg:mt-0">
                     <h3 className="text-xl text-sand-50">
                       Add {destination.name.replace(" National Park", "")} to your trip
                     </h3>
@@ -195,7 +195,7 @@ export default async function DestinationPage({ params }: Params) {
                 </div>
                 <Link
                   href="/packages"
-                  className="text-sm font-bold text-olive-800 underline underline-offset-4 hover:text-beige-700"
+                  className="text-sm font-medium text-olive-800 underline underline-offset-4 hover:text-beige-700"
                 >
                   All packages →
                 </Link>
@@ -254,8 +254,8 @@ function InfoCard({
   children: React.ReactNode;
 }) {
   return (
-    <div className="rounded-[26px] border border-sand-300/70 bg-white p-7">
-      <h3 className="flex items-center gap-2.5 font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-bark-500">
+    <div className="rounded-2xl border border-sand-300/70 bg-white p-7">
+      <h3 className="flex items-center gap-2.5 font-sans text-[13px] font-medium text-bark-500">
         <Icon className="size-4 text-olive-600" />
         {title}
       </h3>
@@ -278,18 +278,18 @@ function RelatedPackage({
   text: string;
 }) {
   return (
-    <article className="group relative flex h-full flex-col overflow-hidden rounded-[26px] border border-sand-300/60 bg-white transition-all duration-500 hover:-translate-y-1.5 hover:border-beige-brand/40 hover:shadow-[0_28px_60px_-24px_rgba(42,48,23,0.3)]">
+    <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-sand-300/60 bg-white transition-colors duration-300 hover:border-beige-brand/40">
       <div className="relative aspect-[16/10] overflow-hidden">
         <Image
           src={image}
           alt=""
           fill
           sizes="(max-width: 768px) 100vw, 33vw"
-          className="object-cover transition-transform duration-700 group-hover:scale-105"
+          className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
         />
       </div>
       <div className="flex flex-1 flex-col p-6">
-        <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-bark-500">
+        <p className="text-[13px] font-medium text-bark-500">
           {meta}
         </p>
         <h3 className="mt-2 text-lg leading-snug text-olive-950">
@@ -301,7 +301,7 @@ function RelatedPackage({
         <p className="mt-2.5 flex-1 text-[15px] leading-relaxed text-bark-700/80">
           {text}
         </p>
-        <span className="mt-5 text-sm font-bold text-olive-800 transition-colors group-hover:text-beige-700">
+        <span className="mt-5 text-sm font-medium text-olive-800 transition-colors group-hover:text-beige-700">
           Read more →
         </span>
       </div>

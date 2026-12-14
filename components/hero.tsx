@@ -2,26 +2,14 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { motion, useScroll, useTransform } from "motion/react";
-import { ArrowRight, ChevronDown, Play } from "lucide-react";
+import { motion } from "motion/react";
+import { ArrowRight } from "lucide-react";
 
-const WORD_1 = "DISCOVER";
-const WORD_2 = "AFRICA";
+const EASE = [0.16, 1, 0.3, 1] as const;
 
 export function Hero() {
-  const sectionRef = useRef<HTMLElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const [videoReady, setVideoReady] = useState(false);
-
-  const { scrollYProgress } = useScroll({
-    target: sectionRef,
-    offset: ["start start", "end start"],
-  });
-
-  // Gentle parallax: the video drifts slower than the copy.
-  const videoY = useTransform(scrollYProgress, [0, 1], ["0%", "18%"]);
-  const contentY = useTransform(scrollYProgress, [0, 1], ["0%", "38%"]);
-  const contentOpacity = useTransform(scrollYProgress, [0, 0.65], [1, 0]);
 
   // Safari on iOS occasionally refuses the initial autoplay; nudge it once.
   useEffect(() => {
@@ -34,139 +22,80 @@ export function Hero() {
   }, []);
 
   return (
-    <section
-      ref={sectionRef}
-      className="relative h-[100svh] min-h-[620px] w-full overflow-hidden bg-olive-950"
-    >
-      {/* ── Video layer ─────────────────────────────────────────────── */}
-      <motion.div style={{ y: videoY }} className="absolute inset-0 -bottom-[18%]">
-        <video
-          ref={videoRef}
-          className={`size-full object-cover transition-opacity duration-1000 ${
-            videoReady ? "opacity-100" : "opacity-0"
-          }`}
-          poster="/video/hero-poster.jpg"
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="auto"
-          onCanPlay={() => setVideoReady(true)}
-          aria-hidden="true"
-        >
-          <source
-            src="/video/hero-mobile.mp4"
-            type="video/mp4"
-            media="(max-width: 640px)"
-          />
-          <source src="/video/hero.mp4" type="video/mp4" />
-        </video>
-
-        {/* Poster fallback while the video buffers */}
-        <div
-          className={`absolute inset-0 bg-[url('/video/hero-poster.jpg')] bg-cover bg-center transition-opacity duration-1000 ${
-            videoReady ? "opacity-0" : "opacity-100"
-          }`}
-        />
-      </motion.div>
-
-      {/* ── Scrims ──────────────────────────────────────────────────── */}
-      <div className="absolute inset-0 bg-gradient-to-b from-olive-950/72 via-olive-950/38 to-olive-950/92" />
-      {/* Symmetric side scrim, so centred copy sits on an even ground */}
-      <div className="absolute inset-0 bg-gradient-to-r from-olive-950/60 via-olive-950/20 to-olive-950/60" />
-      <div className="grain absolute inset-0" />
-
-      {/* ── Content ─────────────────────────────────────────────────── */}
-      <motion.div
-        style={{ y: contentY, opacity: contentOpacity }}
-        className="relative flex h-full flex-col justify-end pb-20 sm:justify-center sm:pb-0 sm:pt-20 md:pt-24"
+    <section className="relative h-[100svh] min-h-[600px] w-full overflow-hidden bg-olive-950">
+      {/* Video, with the poster underneath while it buffers */}
+      <div className="absolute inset-0 bg-[url('/video/hero-poster.jpg')] bg-cover bg-center" />
+      <video
+        ref={videoRef}
+        className={`absolute inset-0 size-full object-cover transition-opacity duration-700 ${
+          videoReady ? "opacity-100" : "opacity-0"
+        }`}
+        poster="/video/hero-poster.jpg"
+        autoPlay
+        muted
+        loop
+        playsInline
+        preload="auto"
+        onCanPlay={() => setVideoReady(true)}
+        aria-hidden="true"
       >
-        <div className="shell text-center">
-          <h1 className="select-none font-display font-bold leading-[0.82] tracking-[-0.045em] text-sand-50 [text-shadow:0_4px_40px_rgba(8,23,14,0.55)]">
-            <span className="sr-only">Discover Africa</span>
+        <source
+          src="/video/hero-mobile.mp4"
+          type="video/mp4"
+          media="(max-width: 640px)"
+        />
+        <source src="/video/hero.mp4" type="video/mp4" />
+      </video>
 
-            {/* DISCOVER */}
-            <span aria-hidden className="block overflow-hidden">
-              <span className="flex justify-center">
-                {WORD_1.split("").map((c, i) => (
-                  <motion.span
-                    key={i}
-                    initial={{ y: "110%", opacity: 0 }}
-                    animate={{ y: 0, opacity: 1 }}
-                    transition={{
-                      delay: 0.15 + i * 0.045,
-                      duration: 1,
-                      ease: [0.16, 1, 0.3, 1],
-                    }}
-                    className="inline-block text-[clamp(3.1rem,13.2vw,11.5rem)]"
-                  >
-                    {c}
-                  </motion.span>
-                ))}
-              </span>
+      {/* Scrims: darker at the top for the bar and at the bottom for the
+          edge, plus a soft dark pool behind the headline so it reads over
+          any frame of the footage. */}
+      <div className="absolute inset-0 bg-gradient-to-b from-olive-950/55 via-olive-950/20 to-olive-950/70" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_45%_at_50%_48%,rgba(42,48,23,0.5),transparent)]" />
+
+      {/* Copy, centred a little above the true middle */}
+      <motion.div
+        initial={{ opacity: 0, y: 16 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.9, delay: 0.1, ease: EASE }}
+        className="relative flex h-full flex-col items-center justify-center pb-8 pt-16 md:pb-4 md:pt-20"
+      >
+        <div className="shell flex flex-col items-center text-center">
+          {/* The two words are sized so they set at the same width, one
+              block of type that fills the phone screen edge to edge. */}
+          <h1 className="font-display font-medium uppercase leading-[0.86] tracking-[-0.03em] text-sand-50">
+            <span className="block text-[clamp(3.5rem,16.4vw,11rem)]">
+              Discover
             </span>
-
-            {/* AFRICA */}
-            <span aria-hidden className="mt-1 block overflow-hidden sm:-mt-2">
-              <span className="flex items-baseline justify-center">
-                {WORD_2.split("").map((c, i) => (
-                  <motion.span
-                    key={i}
-                    initial={{ y: "110%", opacity: 0 }}
-                    animate={{ y: 0, opacity: 1 }}
-                    transition={{
-                      delay: 0.45 + i * 0.05,
-                      duration: 1,
-                      ease: [0.16, 1, 0.3, 1],
-                    }}
-                    className="inline-block text-[clamp(3.6rem,16.4vw,14.5rem)] text-beige-brand [text-shadow:0_10px_60px_rgba(216,199,163,0.25)]"
-                  >
-                    {c}
-                  </motion.span>
-                ))}
-              </span>
+            <span className="block text-[clamp(4.3rem,20.2vw,13.6rem)] text-beige-brand">
+              Africa
             </span>
           </h1>
 
-          {/* Actions */}
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 1.05, duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            className="mt-9 flex flex-col items-center justify-center gap-3 sm:mt-11 sm:flex-row sm:gap-4"
-          >
+          <p className="mt-6 max-w-[34ch] text-base leading-relaxed text-sand-100/85 md:mt-8 md:text-lg">
+            Tanzania safaris and Kilimanjaro climbs, guided by our own team
+            from Arusha
+          </p>
+
+          <div className="mt-8 grid w-full max-w-sm grid-cols-2 gap-3 md:mt-10 md:flex md:w-auto md:max-w-none">
             <Link
               href="/packages"
-              className="group inline-flex items-center justify-center gap-2.5 rounded-full bg-beige-brand px-8 py-4 text-[15px] font-bold text-olive-950 shadow-2xl shadow-beige-brand/25 transition-all duration-300 hover:-translate-y-0.5 hover:bg-beige-300"
+              className="group inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-beige-brand px-5 text-[15px] font-medium text-olive-950 transition-colors hover:bg-beige-300 md:px-7"
             >
-              Explore Safaris
-              <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" />
+              Explore safaris
+              <ArrowRight
+                className="size-4 transition-transform duration-200 group-hover:translate-x-0.5"
+                strokeWidth={1.75}
+              />
             </Link>
             <Link
               href="/book"
-              className="group inline-flex items-center justify-center gap-2.5 rounded-full border border-white/30 bg-white/5 px-8 py-4 text-[15px] font-bold text-white backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-beige-brand hover:bg-white/10"
+              className="inline-flex h-12 items-center justify-center rounded-xl border border-sand-50/35 px-5 text-[15px] font-medium text-sand-50 transition-colors hover:border-sand-50/60 hover:bg-white/10 md:px-7"
             >
-              <Play className="size-3.5 fill-current" />
-              Book Now
+              Book now
             </Link>
-          </motion.div>
+          </div>
         </div>
-      </motion.div>
-
-      {/* ── Scroll cue ──────────────────────────────────────────────── */}
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1.6, duration: 1 }}
-        className="pointer-events-none absolute inset-x-0 bottom-6 hidden justify-center sm:flex"
-      >
-        <motion.span
-          animate={{ y: [0, 9, 0] }}
-          transition={{ duration: 2.2, repeat: Infinity, ease: "easeInOut" }}
-          className="grid size-11 place-items-center rounded-full border border-white/25 text-white/80"
-        >
-          <ChevronDown className="size-4" />
-        </motion.span>
       </motion.div>
     </section>
   );

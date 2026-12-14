@@ -45,33 +45,23 @@ export function SiteHeader() {
   return (
     <>
       <header
-        className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
-          solid
-            ? "bg-sand-50 shadow-[0_8px_30px_-12px_rgba(42,48,23,0.35)]"
-            : "bg-gradient-to-b from-olive-950/70 via-olive-950/25 to-transparent"
+        className={`fixed inset-x-0 top-0 z-50 transition-[background-color,box-shadow] duration-300 ${
+          solid ? "bg-sand-50 shadow-[0_1px_0_rgba(42,48,23,0.1)]" : ""
         }`}
       >
         <div className="shell">
-          <div
-            className={`flex items-center justify-between gap-4 transition-all duration-500 ${
-              solid ? "h-[72px] md:h-20" : "h-20 md:h-24"
-            }`}
-          >
-            {/* Logo */}
+          <div className="flex h-16 items-center justify-between gap-4 md:h-20">
+            {/* Over the video the beige logo sits straight on the footage;
+                once the bar turns cream it switches to the green original. */}
             <Link
               href="/"
               aria-label={`${site.name} home`}
-              className={`flex shrink-0 bg-sand-50 transition-all duration-500 ${
-                solid
-                  ? "self-center p-0"
-                  : "self-start rounded-b-2xl px-3 pb-3 pt-3.5 shadow-lg shadow-black/25"
-              }`}
+              className="flex shrink-0 items-center"
             >
-              {/* Over the hero the logo hangs on a cream tab; once the bar
-                  turns cream the tab blends into it. */}
               <Logo
                 priority
-                className={solid ? "h-12 md:h-14" : "h-16 md:h-[84px]"}
+                tone={solid ? "dark" : "light"}
+                className="h-8 md:h-10"
               />
             </Link>
 
@@ -86,22 +76,23 @@ export function SiteHeader() {
                   <Link
                     key={item.href}
                     href={item.href}
-                    className={`relative rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
+                    aria-current={active ? "page" : undefined}
+                    className={`relative px-3 py-2 text-sm font-medium transition-colors ${
                       active
                         ? solid
-                          ? "text-olive-700"
-                          : "text-beige-brand"
+                          ? "text-olive-950"
+                          : "text-sand-50"
                         : solid
-                          ? "text-olive-950/75 hover:text-olive-950"
-                          : "text-sand-100/85 hover:text-white"
+                          ? "text-bark-600 hover:text-olive-950"
+                          : "text-sand-100/75 hover:text-sand-50"
                     }`}
                   >
                     {item.label}
                     {active && (
-                      <motion.span
-                        layoutId="nav-pill"
-                        className={`absolute inset-0 -z-10 rounded-full ${solid ? "bg-olive-700/10" : "bg-white/10"}`}
-                        transition={{ type: "spring", stiffness: 380, damping: 32 }}
+                      <span
+                        className={`absolute inset-x-3 bottom-0 h-px ${
+                          solid ? "bg-olive-700" : "bg-beige-brand"
+                        }`}
                       />
                     )}
                   </Link>
@@ -110,39 +101,41 @@ export function SiteHeader() {
             </nav>
 
             {/* Actions */}
-            <div className="flex items-center gap-2 sm:gap-3">
+            <div className="flex items-center gap-2 sm:gap-4">
               <a
                 href={site.phoneHref}
-                className={`hidden items-center gap-2 rounded-full border px-4 py-2 text-sm font-semibold transition-colors xl:flex ${
+                className={`hidden items-center gap-2 text-sm font-medium tabular-nums transition-colors xl:flex ${
                   solid
-                    ? "border-olive-950/15 text-olive-950 hover:border-olive-700/50 hover:text-olive-700"
-                    : "border-white/20 text-sand-100 hover:border-beige-brand/60 hover:text-beige-brand"
+                    ? "text-bark-600 hover:text-olive-950"
+                    : "text-sand-100/75 hover:text-sand-50"
                 }`}
               >
-                <Phone className="size-3.5" strokeWidth={2.5} />
+                <Phone className="size-4" strokeWidth={1.5} />
                 {site.phone}
               </a>
+              {/* On phones the hero already carries both actions, so the bar
+                  keeps only the logo and the menu. */}
               <Link
                 href="/book"
-                className={`rounded-full px-5 py-2.5 text-sm font-bold shadow-lg transition-all hover:-translate-y-0.5 hover:shadow-xl sm:px-6 ${
+                className={`hidden rounded-xl px-5 py-2.5 text-sm font-medium transition-colors sm:inline-flex ${
                   solid
-                    ? "bg-olive-700 text-sand-50 shadow-olive-700/20 hover:bg-olive-950"
-                    : "bg-beige-brand text-olive-950 shadow-beige-brand/20 hover:bg-beige-300"
+                    ? "bg-olive-700 text-sand-50 hover:bg-olive-800"
+                    : "bg-beige-brand text-olive-950 hover:bg-beige-300"
                 }`}
               >
-                Book&nbsp;Now
+                Book now
               </Link>
               <button
                 type="button"
                 onClick={() => setOpen(true)}
                 aria-label="Open menu"
-                className={`grid size-10 place-items-center rounded-full border transition-colors lg:hidden ${
+                className={`-mr-2 grid size-11 place-items-center rounded-xl transition-colors lg:hidden ${
                   solid
-                    ? "border-olive-950/15 text-olive-950 hover:border-olive-700/50 hover:text-olive-700"
-                    : "border-white/20 text-sand-100 hover:border-beige-brand/60 hover:text-beige-brand"
+                    ? "text-olive-950 hover:bg-olive-950/5"
+                    : "text-sand-50 hover:bg-white/10"
                 }`}
               >
-                <Menu className="size-5" />
+                <Menu className="size-6" strokeWidth={1.5} />
               </button>
             </div>
           </div>
@@ -156,62 +149,48 @@ export function SiteHeader() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.25 }}
-            className="fixed inset-0 z-[60] lg:hidden"
+            transition={{ duration: 0.2 }}
+            className="fixed inset-0 z-[60] bg-olive-950 lg:hidden"
           >
-            <div className="grain absolute inset-0 bg-olive-950" />
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_10%,rgba(216,199,163,0.16),transparent_55%)]" />
-
-            <div className="relative flex h-dvh flex-col">
-              <div className="shell flex h-24 items-center justify-between">
-                <Logo tone="light" className="h-14" />
+            <div className="flex h-dvh flex-col">
+              <div className="shell flex h-16 items-center justify-between">
+                <Logo tone="light" className="h-8" />
                 <button
                   type="button"
                   onClick={() => setOpen(false)}
                   aria-label="Close menu"
-                  className="grid size-10 place-items-center rounded-full border border-white/20 text-sand-100"
+                  className="-mr-2 grid size-11 place-items-center rounded-xl text-sand-50 hover:bg-white/10"
                 >
-                  <X className="size-5" />
+                  <X className="size-6" strokeWidth={1.5} />
                 </button>
               </div>
 
-              <nav className="shell flex flex-1 flex-col justify-center gap-1 pb-16">
-                {nav.map((item, i) => (
-                  <motion.div
+              <nav className="shell flex flex-1 flex-col justify-center pb-12">
+                {nav.map((item) => (
+                  <Link
                     key={item.href}
-                    initial={{ opacity: 0, y: 24 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.05 + i * 0.05, duration: 0.4 }}
+                    href={item.href}
+                    className="block border-b border-white/10 py-4 font-display text-3xl text-sand-50 transition-colors hover:text-beige-brand"
                   >
-                    <Link
-                      href={item.href}
-                      className="block border-b border-white/10 py-4 font-display text-3xl text-sand-50 transition-colors hover:text-beige-brand"
-                    >
-                      {item.label}
-                    </Link>
-                  </motion.div>
+                    {item.label}
+                  </Link>
                 ))}
 
-                <motion.div
-                  initial={{ opacity: 0, y: 24 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.4, duration: 0.4 }}
-                  className="mt-8 flex flex-col gap-3"
-                >
+                <div className="mt-8 grid gap-2">
                   <Link
                     href="/book"
-                    className="rounded-full bg-beige-brand px-6 py-4 text-center text-base font-bold text-olive-950"
+                    className="rounded-xl bg-beige-brand px-6 py-4 text-center text-base font-medium text-olive-950"
                   >
-                    Book Your Safari
+                    Book your safari
                   </Link>
                   <a
                     href={site.phoneHref}
-                    className="flex items-center justify-center gap-2 rounded-full border border-white/25 px-6 py-4 text-base font-semibold text-sand-100"
+                    className="flex items-center justify-center gap-2 py-3 text-base font-medium tabular-nums text-sand-100/80"
                   >
-                    <Phone className="size-4" />
+                    <Phone className="size-4" strokeWidth={1.5} />
                     {site.phone}
                   </a>
-                </motion.div>
+                </div>
               </nav>
             </div>
           </motion.div>

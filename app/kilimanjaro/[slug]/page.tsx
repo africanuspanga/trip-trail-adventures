@@ -102,8 +102,8 @@ export default async function RoutePage({ params }: Params) {
 
               {optional.length > 0 && (
                 <Reveal>
-                  <div className="mt-12 rounded-[26px] border border-beige-brand/30 bg-beige-brand/[0.08] p-6 md:p-8">
-                    <h3 className="flex items-center gap-2.5 font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-beige-800">
+                  <div className="mt-12 rounded-2xl border border-beige-brand/30 bg-beige-brand/[0.08] p-6 md:p-8">
+                    <h3 className="flex items-center gap-2.5 font-sans text-[13px] font-medium text-beige-800">
                       <Info className="size-4" />
                       The longer variant, strongly recommended
                     </h3>
@@ -127,8 +127,8 @@ export default async function RoutePage({ params }: Params) {
 
               {/* Inclusions */}
               <Reveal>
-                <div className="mt-14 rounded-[26px] border border-olive-600/20 bg-olive-600/[0.06] p-7 md:p-8">
-                  <h3 className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-olive-700">
+                <div className="mt-14 rounded-2xl border border-olive-600/20 bg-olive-600/[0.06] p-7 md:p-8">
+                  <h3 className="font-sans text-[13px] font-medium text-olive-700">
                     The climb package consists of
                   </h3>
                   <ul className="mt-6 grid gap-x-8 gap-y-3.5 sm:grid-cols-2">
@@ -141,7 +141,7 @@ export default async function RoutePage({ params }: Params) {
                   </ul>
 
                   <div className="mt-8 border-t border-olive-600/20 pt-6">
-                    <h4 className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-bark-500">
+                    <h4 className="font-sans text-[13px] font-medium text-bark-500">
                       Please note
                     </h4>
                     <ul className="mt-4 space-y-3">
@@ -160,7 +160,7 @@ export default async function RoutePage({ params }: Params) {
             <aside className="lg:col-span-5 xl:col-span-4">
               <div className="lg:sticky lg:top-28">
                 <Reveal>
-                  <div className="overflow-hidden rounded-[28px] bg-olive-950">
+                  <div className="overflow-hidden rounded-2xl bg-olive-950">
                     <div className="relative aspect-[4/3]">
                       <Image
                         src={route.gallery[1] ?? route.image}
@@ -172,7 +172,7 @@ export default async function RoutePage({ params }: Params) {
                       <div className="absolute inset-0 bg-gradient-to-t from-olive-950 to-transparent" />
                     </div>
                     <div className="p-7">
-                      <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-beige-brand">
+                      <p className="text-[13px] font-medium text-beige-brand">
                         {route.successProfile}
                       </p>
                       <h3 className="mt-2.5 text-2xl leading-snug text-sand-50">
@@ -190,8 +190,8 @@ export default async function RoutePage({ params }: Params) {
                 </Reveal>
 
                 <Reveal delay={0.06}>
-                  <div className="mt-5 rounded-[26px] border border-sand-300/70 bg-white p-7">
-                    <h3 className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-bark-500">
+                  <div className="mt-5 rounded-2xl border border-sand-300/70 bg-white p-7">
+                    <h3 className="font-sans text-[13px] font-medium text-bark-500">
                       Route highlights
                     </h3>
                     <ul className="mt-5 space-y-3.5">
@@ -203,7 +203,7 @@ export default async function RoutePage({ params }: Params) {
                       ))}
                     </ul>
 
-                    <h3 className="mt-8 border-t border-sand-200 pt-6 font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-bark-500">
+                    <h3 className="mt-8 border-t border-sand-200 pt-6 font-sans text-[13px] font-medium text-bark-500">
                       Best for
                     </h3>
                     <ul className="mt-5 space-y-3.5">
@@ -223,7 +223,7 @@ export default async function RoutePage({ params }: Params) {
       </section>
 
       {/* Other routes */}
-      <section className="grain relative overflow-hidden border-t border-white/5 bg-olive-950 py-16 md:py-24">
+      <section className="relative overflow-hidden border-t border-white/5 bg-olive-950 py-16 md:py-24">
         <div className="shell relative">
           <Reveal>
             <div className="flex flex-wrap items-end justify-between gap-4">
@@ -232,7 +232,7 @@ export default async function RoutePage({ params }: Params) {
               </h2>
               <Link
                 href="/kilimanjaro"
-                className="text-sm font-bold text-beige-brand underline underline-offset-4"
+                className="text-sm font-medium text-beige-brand underline underline-offset-4"
               >
                 Compare all six →
               </Link>
@@ -286,19 +286,19 @@ function StageCard({
 }) {
   return (
     <div
-      className={`rounded-[24px] border p-6 md:p-8 ${
+      className={`rounded-2xl border p-6 md:p-8 ${
         variant === "optional"
           ? "border-beige-brand/25 bg-white/70"
           : "border-sand-300/70 bg-white"
       }`}
     >
       <div className="flex flex-col gap-4 md:flex-row md:gap-6">
-        <span className="grid size-11 shrink-0 place-items-center rounded-full bg-olive-900 font-sans text-[13px] font-bold text-beige-brand">
+        <span className="grid size-11 shrink-0 place-items-center rounded-full bg-olive-900 font-sans text-[13px] font-medium text-beige-brand">
           {index}
         </span>
 
         <div className="flex-1">
-          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-bark-500">
+          <p className="text-[13px] font-medium text-bark-500">
             {stage.day}
           </p>
           <h3 className="mt-1.5 text-xl leading-snug text-olive-950">
@@ -318,7 +318,7 @@ function StageCard({
           <p className="mt-5 text-[15px] leading-[1.75] text-bark-700/90">{stage.text}</p>
 
           {stage.note && (
-            <p className="mt-4 rounded-xl bg-beige-brand/12 px-4 py-3 text-[14px] font-semibold text-beige-800">
+            <p className="mt-4 rounded-xl bg-beige-brand/12 px-4 py-3 text-[14px] font-medium text-beige-800">
               {stage.note}
             </p>
           )}
@@ -339,11 +339,11 @@ function Metric({
 }) {
   return (
     <div>
-      <dt className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-[0.14em] text-bark-500">
+      <dt className="flex items-center gap-1.5 text-[13px] font-medium text-bark-500">
         <Icon className="size-3" />
         {label}
       </dt>
-      <dd className="mt-1 text-[15px] font-semibold text-olive-900">{value}</dd>
+      <dd className="mt-1 text-[15px] font-medium text-olive-900">{value}</dd>
     </div>
   );
 }
@@ -351,7 +351,7 @@ function Metric({
 function Fact({ label, value }: { label: string; value: string }) {
   return (
     <div>
-      <dt className="text-[10px] font-bold uppercase tracking-[0.18em] text-bark-500">
+      <dt className="text-[13px] font-medium text-bark-500">
         {label}
       </dt>
       <dd className="mt-1.5 font-display text-xl text-olive-950">{value}</dd>

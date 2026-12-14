@@ -117,7 +117,7 @@ export default function RootLayout({
         </noscript>
         <a
           href="#main"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-beige-brand focus:px-5 focus:py-2.5 focus:text-sm focus:font-bold focus:text-olive-950"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-xl focus:bg-beige-brand focus:px-5 focus:py-2.5 focus:text-sm focus:font-medium focus:text-olive-950"
         >
           Skip to content
         </a>

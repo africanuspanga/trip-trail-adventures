@@ -13,7 +13,6 @@ export default function NotFound() {
         className="object-cover opacity-30"
       />
       <div className="absolute inset-0 bg-gradient-to-t from-olive-950 via-olive-950/85 to-olive-950/60" />
-      <div className="grain absolute inset-0" />
 
       <div className="shell relative py-32 text-center">
         <p className="eyebrow justify-center text-beige-brand">Lost the trail</p>
@@ -35,7 +34,7 @@ export default function NotFound() {
             <Link
               key={href}
               href={href}
-              className={`group inline-flex items-center gap-2 rounded-full px-6 py-3.5 text-[15px] font-bold transition-all hover:-translate-y-0.5 ${
+              className={`group inline-flex items-center gap-2 rounded-xl px-6 py-3.5 text-[15px] font-medium transition-colors ${
                 i === 0
                   ? "bg-beige-brand text-olive-950 hover:bg-beige-300"
                   : "border border-white/25 text-sand-50 hover:border-beige-brand hover:text-beige-brand"

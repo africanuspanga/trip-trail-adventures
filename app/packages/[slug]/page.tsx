@@ -62,7 +62,7 @@ export default async function PackagePage({ params }: Params) {
           {pkg.parks.map((park) => (
             <span
               key={park}
-              className="rounded-full border border-white/25 bg-white/10 px-4 py-2 text-[13px] font-semibold text-sand-100 backdrop-blur-sm"
+              className="rounded-md bg-white/10 px-3 py-1.5 text-[13px] text-sand-100"
             >
               {park}
             </span>
@@ -102,7 +102,7 @@ export default async function PackagePage({ params }: Params) {
               <ol className="mt-12 space-y-5">
                 {pkg.itinerary.map((day, i) => (
                   <Reveal key={day.day} as="li" delay={Math.min(i, 5) * 0.05}>
-                    <div className="relative rounded-[26px] border border-sand-300/70 bg-white p-6 md:p-8">
+                    <div className="relative rounded-2xl border border-sand-300/70 bg-white p-6 md:p-8">
                       {/* Connector line */}
                       {i < pkg.itinerary.length - 1 && (
                         <span
@@ -112,12 +112,12 @@ export default async function PackagePage({ params }: Params) {
                       )}
 
                       <div className="flex flex-col gap-4 md:flex-row md:gap-6">
-                        <span className="relative z-10 grid size-11 shrink-0 place-items-center rounded-full bg-olive-900 font-sans text-[13px] font-bold text-beige-brand">
+                        <span className="relative z-10 grid size-11 shrink-0 place-items-center rounded-full bg-olive-900 font-sans text-[13px] font-medium text-beige-brand">
                           {i + 1}
                         </span>
 
                         <div className="flex-1">
-                          <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-bark-500">
+                          <p className="text-[13px] font-medium text-bark-500">
                             {day.day}
                           </p>
                           <h3 className="mt-1.5 text-xl leading-snug text-olive-950">
@@ -127,7 +127,7 @@ export default async function PackagePage({ params }: Params) {
                           <ul className="mt-5 space-y-3.5">
                             {day.items.map((item) => (
                               <li key={item.label} className="text-[15px] leading-relaxed">
-                                <span className="font-bold text-olive-900">
+                                <span className="font-medium text-olive-900">
                                   {item.label}:
                                 </span>{" "}
                                 <span className="text-bark-700/90">{item.text}</span>
@@ -140,7 +140,7 @@ export default async function PackagePage({ params }: Params) {
                               {day.accommodation && (
                                 <span className="inline-flex items-center gap-2 text-bark-600">
                                   <BedDouble className="size-3.5 text-olive-600" />
-                                  <span className="font-semibold text-olive-900">
+                                  <span className="font-medium text-olive-900">
                                     {day.accommodation}
                                   </span>
                                 </span>
@@ -161,7 +161,7 @@ export default async function PackagePage({ params }: Params) {
               </ol>
 
               <Reveal>
-                <p className="mt-8 text-center font-display text-sm uppercase tracking-[0.24em] text-bark-500">
+                <p className="mt-8 text-center font-display text-sm text-bark-500">
                   End of tour
                 </p>
               </Reveal>
@@ -169,8 +169,8 @@ export default async function PackagePage({ params }: Params) {
               {/* Inclusions */}
               <Reveal>
                 <div className="mt-14 grid gap-5 sm:grid-cols-2">
-                  <div className="rounded-[26px] border border-olive-600/20 bg-olive-600/[0.06] p-7">
-                    <h3 className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-olive-700">
+                  <div className="rounded-2xl border border-olive-600/20 bg-olive-600/[0.06] p-7">
+                    <h3 className="font-sans text-[13px] font-medium text-olive-700">
                       What&apos;s included
                     </h3>
                     <ul className="mt-5 space-y-3">
@@ -183,8 +183,8 @@ export default async function PackagePage({ params }: Params) {
                     </ul>
                   </div>
 
-                  <div className="rounded-[26px] border border-sand-300/70 bg-white p-7">
-                    <h3 className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-bark-500">
+                  <div className="rounded-2xl border border-sand-300/70 bg-white p-7">
+                    <h3 className="font-sans text-[13px] font-medium text-bark-500">
                       Not included
                     </h3>
                     <ul className="mt-5 space-y-3">
@@ -204,7 +204,7 @@ export default async function PackagePage({ params }: Params) {
             <aside className="lg:col-span-5 xl:col-span-4">
               <div className="lg:sticky lg:top-28">
                 <Reveal>
-                  <div className="overflow-hidden rounded-[28px] bg-olive-950">
+                  <div className="overflow-hidden rounded-2xl bg-olive-950">
                     <div className="relative aspect-[4/3]">
                       <Image
                         src={pkg.gallery[1] ?? pkg.image}
@@ -232,8 +232,8 @@ export default async function PackagePage({ params }: Params) {
                 </Reveal>
 
                 <Reveal delay={0.06}>
-                  <div className="mt-5 rounded-[26px] border border-sand-300/70 bg-white p-7">
-                    <h3 className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-bark-500">
+                  <div className="mt-5 rounded-2xl border border-sand-300/70 bg-white p-7">
+                    <h3 className="font-sans text-[13px] font-medium text-bark-500">
                       Trip highlights
                     </h3>
                     <ul className="mt-5 space-y-3.5">
@@ -263,7 +263,7 @@ export default async function PackagePage({ params }: Params) {
                 </h2>
                 <Link
                   href="/packages"
-                  className="inline-flex items-center gap-1.5 text-sm font-bold text-olive-800 underline underline-offset-4 hover:text-beige-700"
+                  className="inline-flex items-center gap-1.5 text-sm font-medium text-olive-800 underline underline-offset-4 hover:text-beige-700"
                 >
                   All packages
                   <ArrowUpRight className="size-4" />
@@ -274,16 +274,16 @@ export default async function PackagePage({ params }: Params) {
             <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((p, i) => (
                 <Reveal key={p.slug} as="li" delay={i * 0.08} className="h-full">
-                  <article className="group relative flex h-full flex-col overflow-hidden rounded-[26px] border border-sand-300/60 bg-white transition-all duration-500 hover:-translate-y-1.5 hover:border-beige-brand/40">
+                  <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-sand-300/60 bg-white transition-colors duration-300 hover:border-beige-brand/40">
                     <div className="relative aspect-[16/10] overflow-hidden">
                       <Image
                         src={p.image}
                         alt=""
                         fill
                         sizes="(max-width: 768px) 100vw, 33vw"
-                        className="object-cover transition-transform duration-700 group-hover:scale-105"
+                        className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
                       />
-                      <span className="absolute left-4 top-4 rounded-full bg-beige-brand px-3 py-1 text-[11px] font-bold uppercase tracking-[0.12em] text-olive-950">
+                      <span className="absolute left-4 top-4 rounded-md bg-sand-50 px-2 py-1 text-[13px] tabular-nums text-olive-950">
                         {p.days} days
                       </span>
                     </div>
@@ -297,7 +297,7 @@ export default async function PackagePage({ params }: Params) {
                       <p className="mt-2.5 flex-1 text-[15px] leading-relaxed text-bark-700/80">
                         {p.summary}
                       </p>
-                      <span className="mt-5 text-sm font-bold text-olive-800 transition-colors group-hover:text-beige-700">
+                      <span className="mt-5 text-sm font-medium text-olive-800 transition-colors group-hover:text-beige-700">
                         Read more →
                       </span>
                     </div>
@@ -317,7 +317,7 @@ export default async function PackagePage({ params }: Params) {
 function Fact({ label, value }: { label: string; value: string }) {
   return (
     <div>
-      <dt className="text-[10px] font-bold uppercase tracking-[0.18em] text-bark-500">
+      <dt className="text-[13px] font-medium text-bark-500">
         {label}
       </dt>
       <dd className="mt-1.5 font-display text-xl text-olive-950">{value}</dd>

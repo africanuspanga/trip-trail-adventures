@@ -132,7 +132,7 @@ export function BookingForm({ compact = false }: { compact?: boolean }) {
                     onChange={() => setTourType(t)}
                     className="peer sr-only"
                   />
-                  <span className="inline-block rounded-full border border-sand-300 bg-white px-4 py-2.5 text-sm font-semibold text-bark-700 transition-all peer-checked:border-olive-700 peer-checked:bg-olive-700 peer-checked:text-sand-50 peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-beige-brand hover:border-beige-brand/60">
+                  <span className="inline-block rounded-xl border border-sand-300 bg-white px-4 py-2.5 text-sm font-medium text-bark-700 transition-colors peer-checked:border-olive-700 peer-checked:bg-olive-700 peer-checked:text-sand-50 peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-beige-brand hover:border-beige-brand/60">
                     {t}
                   </span>
                 </label>
@@ -212,7 +212,7 @@ export function BookingForm({ compact = false }: { compact?: boolean }) {
               {ADD_ONS.map((a) => (
                 <label key={a} className="cursor-pointer">
                   <input type="checkbox" name="addOns" value={a} className="peer sr-only" />
-                  <span className="inline-block rounded-full border border-sand-300 bg-white px-4 py-2.5 text-sm font-medium text-bark-700 transition-all peer-checked:border-olive-700 peer-checked:bg-olive-800 peer-checked:text-sand-50 peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-beige-brand hover:border-olive-700/50">
+                  <span className="inline-block rounded-xl border border-sand-300 bg-white px-4 py-2.5 text-sm font-medium text-bark-700 transition-colors peer-checked:border-olive-700 peer-checked:bg-olive-800 peer-checked:text-sand-50 peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-beige-brand hover:border-olive-700/50">
                     {a}
                   </span>
                 </label>
@@ -250,7 +250,7 @@ export function BookingForm({ compact = false }: { compact?: boolean }) {
           We reply to every enquiry within 24 hours with a tailored itinerary.
           No obligation, and nothing is charged at this stage. See how we use your
           details in our{" "}
-          <Link href="/privacy" className="font-semibold text-olive-800 underline underline-offset-4">
+          <Link href="/privacy" className="font-medium text-olive-800 underline underline-offset-4">
             privacy policy
           </Link>
           .
@@ -258,7 +258,7 @@ export function BookingForm({ compact = false }: { compact?: boolean }) {
         <button
           type="submit"
           disabled={pending}
-          className="inline-flex items-center justify-center gap-2.5 rounded-full bg-olive-700 px-8 py-4 text-[15px] font-bold text-sand-50 shadow-lg shadow-olive-900/20 transition-all hover:-translate-y-0.5 hover:bg-olive-800 disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0"
+          className="inline-flex items-center justify-center gap-2.5 rounded-xl bg-olive-700 px-8 py-4 text-[15px] font-medium text-sand-50 transition-colors hover:bg-olive-800 disabled:cursor-not-allowed disabled:opacity-60"
         >
           {pending ? (
             <>
@@ -284,7 +284,7 @@ function SuccessPanel({ state }: { state: BookingState }) {
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-      className="rounded-[28px] border border-olive-700/20 bg-olive-950 p-8 text-center md:p-14"
+      className="rounded-2xl border border-olive-700/20 bg-olive-950 p-8 text-center md:p-14"
     >
       <span className="mx-auto grid size-16 place-items-center rounded-full bg-beige-brand">
         <Check className="size-8 text-olive-950" strokeWidth={3} />
@@ -295,7 +295,7 @@ function SuccessPanel({ state }: { state: BookingState }) {
         with a tailored itinerary and everything you need to know.
       </p>
       {state.reference && (
-        <p className="mt-5 inline-block rounded-full border border-white/15 bg-white/5 px-5 py-2 text-sm font-semibold text-beige-brand">
+        <p className="mt-5 inline-block rounded-full border border-white/15 bg-white/5 px-5 py-2 text-sm font-medium text-beige-brand">
           Reference {state.reference}
         </p>
       )}
@@ -309,14 +309,14 @@ function SuccessPanel({ state }: { state: BookingState }) {
           )}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center gap-2.5 rounded-full bg-[#25D366] px-7 py-3.5 text-[15px] font-bold text-white transition-transform hover:-translate-y-0.5"
+          className="inline-flex items-center justify-center gap-2.5 rounded-xl bg-[#25D366] px-7 py-3.5 text-[15px] font-medium text-white transition-colors hover:bg-[#1fb957]"
         >
           <MessageCircle className="size-4" />
           Continue on WhatsApp
         </a>
         <a
           href={`mailto:${site.email}`}
-          className="inline-flex items-center justify-center gap-2.5 rounded-full border border-white/25 px-7 py-3.5 text-[15px] font-bold text-sand-50 transition-colors hover:border-beige-brand hover:text-beige-brand"
+          className="inline-flex items-center justify-center gap-2.5 rounded-xl border border-white/25 px-7 py-3.5 text-[15px] font-medium text-sand-50 transition-colors hover:border-beige-brand hover:text-beige-brand"
         >
           <Mail className="size-4" />
           {site.email}
@@ -325,7 +325,7 @@ function SuccessPanel({ state }: { state: BookingState }) {
 
       <Link
         href="/"
-        className="mt-8 inline-block text-sm font-semibold text-sand-100/60 underline underline-offset-4 transition-colors hover:text-beige-brand"
+        className="mt-8 inline-block text-sm font-medium text-sand-100/60 underline underline-offset-4 transition-colors hover:text-beige-brand"
       >
         Back to home
       </Link>
@@ -351,7 +351,7 @@ function Fieldset({
   return (
     <fieldset>
       <legend className="mb-6 flex items-center gap-3">
-        <span className="grid size-8 place-items-center rounded-full bg-olive-900 font-sans text-[11px] font-bold text-beige-brand">
+        <span className="grid size-8 place-items-center rounded-full bg-olive-900 font-sans text-[13px] font-medium text-beige-brand">
           {step}
         </span>
         <span className="font-display text-xl text-olive-950">{title}</span>
@@ -382,7 +382,7 @@ function Field({
   children: React.ReactNode;
 }) {
   const labelClass =
-    "mb-2 block text-[13px] font-bold uppercase tracking-[0.08em] text-bark-600";
+    "mb-2 block text-[13px] font-medium text-bark-600";
   const labelContent = (
     <>
       {label}
@@ -404,7 +404,7 @@ function Field({
       {children}
       {hint && !error && <p className="mt-1.5 text-xs text-bark-500">{hint}</p>}
       {error && (
-        <p className="mt-1.5 flex items-center gap-1.5 text-xs font-semibold text-red-700">
+        <p className="mt-1.5 flex items-center gap-1.5 text-xs font-medium text-red-700">
           <AlertCircle className="size-3" />
           {error}
         </p>

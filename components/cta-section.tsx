@@ -34,8 +34,6 @@ export function CtaSection({
         className="object-cover opacity-30"
       />
       <div className="absolute inset-0 bg-gradient-to-r from-olive-950 via-olive-950/92 to-olive-950/55" />
-      <div className="grain absolute inset-0" />
-      <div className="pointer-events-none absolute -right-32 top-1/2 size-[36rem] -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(216,199,163,0.18),transparent_65%)]" />
 
       <div className="shell relative py-20 md:py-28 lg:py-32">
         <div className="max-w-2xl">
@@ -62,7 +60,7 @@ export function CtaSection({
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2.5 rounded-full border border-white/25 px-7 py-3.5 text-[15px] font-bold text-sand-50 backdrop-blur-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-[#25D366] hover:text-[#25D366]"
+                className="inline-flex items-center justify-center gap-2.5 rounded-xl border border-white/25 px-7 py-3.5 text-[15px] font-medium text-sand-50 transition-colors duration-300 hover:border-[#25D366] hover:text-[#25D366]"
               >
                 <MessageCircle className="size-4" />
                 Chat on WhatsApp
@@ -76,28 +74,24 @@ export function CtaSection({
                 href={site.phoneHref}
                 className="group flex items-center gap-3 text-sand-100/80 transition-colors hover:text-beige-brand"
               >
-                <span className="grid size-11 shrink-0 place-items-center rounded-full border border-white/15 transition-colors group-hover:border-beige-brand/50">
-                  <Phone className="size-4" />
-                </span>
+                <Phone className="size-5 shrink-0 text-sand-100/50" strokeWidth={1.5} />
                 <span>
-                  <span className="block text-[11px] font-bold uppercase tracking-[0.16em] text-sand-100/45">
+                  <span className="block text-[13px] text-sand-100/55">
                     Call or WhatsApp
                   </span>
-                  <span className="block font-semibold">{site.phone}</span>
+                  <span className="block font-medium">{site.phone}</span>
                 </span>
               </a>
               <a
                 href={`mailto:${site.email}`}
                 className="group flex items-center gap-3 text-sand-100/80 transition-colors hover:text-beige-brand"
               >
-                <span className="grid size-11 shrink-0 place-items-center rounded-full border border-white/15 transition-colors group-hover:border-beige-brand/50">
-                  <Mail className="size-4" />
-                </span>
+                <Mail className="size-5 shrink-0 text-sand-100/50" strokeWidth={1.5} />
                 <span>
-                  <span className="block text-[11px] font-bold uppercase tracking-[0.16em] text-sand-100/45">
+                  <span className="block text-[13px] text-sand-100/55">
                     Email us
                   </span>
-                  <span className="block font-semibold">{site.email}</span>
+                  <span className="block font-medium">{site.email}</span>
                 </span>
               </a>
             </div>

@@ -103,12 +103,10 @@ export default function ContactPage() {
                   {...(c.external
                     ? { target: "_blank", rel: "noopener noreferrer" }
                     : {})}
-                  className="group flex h-full flex-col rounded-[26px] border border-sand-300/70 bg-white p-7 transition-all duration-500 hover:-translate-y-1 hover:border-beige-brand/50 hover:shadow-[0_24px_50px_-24px_rgba(42,48,23,0.3)]"
+                  className="group flex h-full flex-col rounded-2xl border border-sand-300/70 bg-white p-6 transition-colors duration-300 hover:border-olive-950/25"
                 >
-                  <span className="grid size-12 place-items-center rounded-2xl bg-olive-900 text-beige-brand transition-colors group-hover:bg-beige-brand group-hover:text-olive-950">
-                    <c.icon className="size-5" />
-                  </span>
-                  <p className="mt-5 text-[11px] font-bold uppercase tracking-[0.2em] text-bark-500">
+                  <p className="flex items-center gap-2 text-[13px] text-bark-500">
+                    <c.icon className="size-4 shrink-0" />
                     {c.label}
                   </p>
                   {/* The booking address is far longer than the phone numbers,
@@ -130,12 +128,10 @@ export default function ContactPage() {
 
           <Reveal delay={0.2}>
             <div className="mt-6 grid gap-5 sm:grid-cols-2">
-              <div className="flex items-start gap-4 rounded-[24px] border border-sand-300/70 bg-white p-6">
-                <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-beige-brand/15 text-beige-700">
-                  <MapPin className="size-5" />
-                </span>
+              <div className="flex items-start gap-4 rounded-2xl border border-sand-300/70 bg-white p-6">
+                <MapPin className="mt-0.5 size-5 shrink-0 text-bark-500" strokeWidth={1.5} />
                 <div>
-                  <p className="font-sans text-[15px] font-bold text-olive-950">
+                  <p className="font-sans text-[15px] font-medium text-olive-950">
                     Where we operate from
                   </p>
                   <p className="mt-1 text-[15px] leading-relaxed text-bark-700/85">
@@ -150,12 +146,10 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              <div className="flex items-start gap-4 rounded-[24px] border border-sand-300/70 bg-white p-6">
-                <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-beige-brand/15 text-beige-700">
-                  <Clock className="size-5" />
-                </span>
+              <div className="flex items-start gap-4 rounded-2xl border border-sand-300/70 bg-white p-6">
+                <Clock className="mt-0.5 size-5 shrink-0 text-bark-500" strokeWidth={1.5} />
                 <div>
-                  <p className="font-sans text-[15px] font-bold text-olive-950">
+                  <p className="font-sans text-[15px] font-medium text-olive-950">
                     Response time
                   </p>
                   <p className="mt-1 text-[15px] leading-relaxed text-bark-700/85">
@@ -202,7 +196,7 @@ export default function ContactPage() {
             <aside className="lg:col-span-4">
               <div className="space-y-5 lg:sticky lg:top-28">
                 <Reveal delay={0.06}>
-                  <div className="relative aspect-[4/5] overflow-hidden rounded-[28px]">
+                  <div className="relative aspect-[4/5] overflow-hidden rounded-2xl">
                     <Image
                       src="/images/kilimanjaro-arms-open.jpg"
                       alt="A traveller standing with arms open in front of Mount Kilimanjaro"
@@ -221,8 +215,8 @@ export default function ContactPage() {
                 </Reveal>
 
                 <Reveal delay={0.12}>
-                  <div className="rounded-[26px] border border-sand-300/70 bg-white p-7">
-                    <h3 className="font-sans text-[11px] font-bold uppercase tracking-[0.2em] text-bark-500">
+                  <div className="rounded-2xl border border-sand-300/70 bg-white p-7">
+                    <h3 className="font-sans text-[13px] font-medium text-bark-500">
                       Quick links
                     </h3>
                     <ul className="mt-5 space-y-3">
@@ -235,7 +229,7 @@ export default function ContactPage() {
                         <li key={href}>
                           <Link
                             href={href}
-                            className="text-[15px] font-semibold text-olive-900 underline underline-offset-4 transition-colors hover:text-beige-700"
+                            className="text-[15px] font-medium text-olive-900 underline underline-offset-4 transition-colors hover:text-beige-700"
                           >
                             {label} →
                           </Link>

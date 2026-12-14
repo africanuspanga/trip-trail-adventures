@@ -10,8 +10,8 @@ export function RecommendedBy() {
     <section className="border-y border-sand-200 bg-sand-100 py-14 md:py-16">
       <div className="shell">
         <Reveal>
-          <p className="text-center text-[11px] font-bold uppercase tracking-[0.24em] text-bark-500">
-            Recommended by · Trusted by · Licensed with
+          <p className="text-center text-[13px] font-medium text-bark-500">
+            Recommended by and licensed with
           </p>
         </Reveal>
       </div>
@@ -26,7 +26,7 @@ export function RecommendedBy() {
                   alt={p.name}
                   width={220}
                   height={90}
-                  className="h-9 w-auto object-contain transition-transform duration-500 hover:scale-105 md:h-11"
+                  className="h-9 w-auto object-contain md:h-11"
                 />
               </li>
             ))}
