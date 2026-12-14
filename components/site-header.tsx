@@ -47,7 +47,7 @@ export function SiteHeader() {
       <header
         className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
           solid
-            ? "bg-olive-950/92 backdrop-blur-xl shadow-[0_1px_0_0_rgba(216,199,163,0.14)]"
+            ? "bg-sand-50 shadow-[0_8px_30px_-12px_rgba(42,48,23,0.35)]"
             : "bg-gradient-to-b from-olive-950/70 via-olive-950/25 to-transparent"
         }`}
       >
@@ -61,10 +61,18 @@ export function SiteHeader() {
             <Link
               href="/"
               aria-label={`${site.name} home`}
-              className="flex shrink-0 self-start"
+              className={`flex shrink-0 bg-sand-50 transition-all duration-500 ${
+                solid
+                  ? "self-center p-0"
+                  : "self-start rounded-b-2xl px-3 pb-3 pt-3.5 shadow-lg shadow-black/25"
+              }`}
             >
-              {/* Cream tab hanging from the top edge of the header */}
-              <Logo priority compact={solid} className="rounded-b-2xl" />
+              {/* Over the hero the logo hangs on a cream tab; once the bar
+                  turns cream the tab blends into it. */}
+              <Logo
+                priority
+                className={solid ? "h-12 md:h-14" : "h-16 md:h-[84px]"}
+              />
             </Link>
 
             {/* Desktop nav */}
@@ -80,15 +88,19 @@ export function SiteHeader() {
                     href={item.href}
                     className={`relative rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
                       active
-                        ? "text-beige-brand"
-                        : "text-sand-100/85 hover:text-white"
+                        ? solid
+                          ? "text-olive-700"
+                          : "text-beige-brand"
+                        : solid
+                          ? "text-olive-950/75 hover:text-olive-950"
+                          : "text-sand-100/85 hover:text-white"
                     }`}
                   >
                     {item.label}
                     {active && (
                       <motion.span
                         layoutId="nav-pill"
-                        className="absolute inset-0 -z-10 rounded-full bg-white/10"
+                        className={`absolute inset-0 -z-10 rounded-full ${solid ? "bg-olive-700/10" : "bg-white/10"}`}
                         transition={{ type: "spring", stiffness: 380, damping: 32 }}
                       />
                     )}
@@ -101,14 +113,22 @@ export function SiteHeader() {
             <div className="flex items-center gap-2 sm:gap-3">
               <a
                 href={site.phoneHref}
-                className="hidden items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-sm font-semibold text-sand-100 transition-colors hover:border-beige-brand/60 hover:text-beige-brand xl:flex"
+                className={`hidden items-center gap-2 rounded-full border px-4 py-2 text-sm font-semibold transition-colors xl:flex ${
+                  solid
+                    ? "border-olive-950/15 text-olive-950 hover:border-olive-700/50 hover:text-olive-700"
+                    : "border-white/20 text-sand-100 hover:border-beige-brand/60 hover:text-beige-brand"
+                }`}
               >
                 <Phone className="size-3.5" strokeWidth={2.5} />
                 {site.phone}
               </a>
               <Link
                 href="/book"
-                className="rounded-full bg-beige-brand px-5 py-2.5 text-sm font-bold text-olive-950 shadow-lg shadow-beige-brand/20 transition-all hover:-translate-y-0.5 hover:bg-beige-300 hover:shadow-xl hover:shadow-beige-brand/30 sm:px-6"
+                className={`rounded-full px-5 py-2.5 text-sm font-bold shadow-lg transition-all hover:-translate-y-0.5 hover:shadow-xl sm:px-6 ${
+                  solid
+                    ? "bg-olive-700 text-sand-50 shadow-olive-700/20 hover:bg-olive-950"
+                    : "bg-beige-brand text-olive-950 shadow-beige-brand/20 hover:bg-beige-300"
+                }`}
               >
                 Book&nbsp;Now
               </Link>
@@ -116,7 +136,11 @@ export function SiteHeader() {
                 type="button"
                 onClick={() => setOpen(true)}
                 aria-label="Open menu"
-                className="grid size-10 place-items-center rounded-full border border-white/20 text-sand-100 transition-colors hover:border-beige-brand/60 hover:text-beige-brand lg:hidden"
+                className={`grid size-10 place-items-center rounded-full border transition-colors lg:hidden ${
+                  solid
+                    ? "border-olive-950/15 text-olive-950 hover:border-olive-700/50 hover:text-olive-700"
+                    : "border-white/20 text-sand-100 hover:border-beige-brand/60 hover:text-beige-brand"
+                }`}
               >
                 <Menu className="size-5" />
               </button>
@@ -140,7 +164,7 @@ export function SiteHeader() {
 
             <div className="relative flex h-dvh flex-col">
               <div className="shell flex h-24 items-center justify-between">
-                <Logo size="sm" className="rounded-2xl" />
+                <Logo tone="light" className="h-14" />
                 <button
                   type="button"
                   onClick={() => setOpen(false)}

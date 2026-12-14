@@ -96,8 +96,10 @@ ffmpeg -i hero-video-original.mp4 -vf "crop=1920:968:0:56,scale=1600:-2" \
 
 Display type is Fraunces, UI type is Manrope, both via `next/font`.
 
-The logo is `public/brand/logo-primary.png` (green mark, dark wordmark, transparent),
-rendered through `components/logo.tsx` on a cream badge so it reads on dark sections. The TT favicon is `app/icon.png` and `app/apple-icon.png`;
+The logo is `public/brand/logo-primary.png` (green mark, dark wordmark) with a beige
+twin, `logo-beige.png`, for the dark footer and mobile menu; both render through
+`components/logo.tsx`. Over the home hero the header logo hangs on a cream tab that
+blends into the cream header bar once it turns solid. The favicon (the Africa/giraffe mark) is `app/icon.png` and `app/apple-icon.png`;
 the default share image (`app/opengraph-image.tsx`) shows the logo on cream.
 
 Social icons render unlinked until a profile URL is added to `socials` in

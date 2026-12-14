@@ -19,7 +19,7 @@ export function SiteFooter() {
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-8">
           {/* Brand */}
           <div className="lg:col-span-4">
-            <Logo size="lg" className="rounded-2xl" />
+            <Logo tone="light" className="h-24" />
             <p className="mt-5 max-w-sm text-[15px] leading-relaxed text-sand-100/70">
               A Tanzanian company running Northern and Southern Circuit safaris,
               Kilimanjaro treks and Zanzibar escapes, with our own guides, our own
